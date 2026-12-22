@@ -1,0 +1,6 @@
+{
+  "name": "ECOVIA",
+  "description": "Geospatial climate-risk and community-preparedness planning platform for India covering heat, flood, and drought exposure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

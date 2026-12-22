@@ -1,0 +1,292 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #F3F0E7;
+  --bg-surface: #FAF8F2;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: #EAE5D9;
+  --bg-rail: #183D35;
+  --bg-rail-hover: #215147;
+  --ink-rail: #F3F0E7;
+  --ink-rail-muted: #B6C5B4;
+
+  --ink: #172521;
+  --ink-secondary: #3C4F49;
+  --ink-muted: #5F706A;
+  --border-hairline: #D7D1C2;
+  --border-strong: #B8B09D;
+
+  --forest: #183D35;
+  --forest-soft: #E1E9E4;
+  --sage: #A8B6A0;
+  --terracotta: #C76D4D;
+  --amber: #D6A34D;
+
+  --hazard-heat: #C05633;
+  --hazard-heat-bg: #F6E6DE;
+  --hazard-flood: #2B5B78;
+  --hazard-flood-bg: #E0EBF1;
+  --hazard-drought: #A7741D;
+  --hazard-drought-bg: #F4ECD6;
+  --hazard-cyclone: #265C5E;
+  --hazard-cyclone-bg: #DFECEA;
+
+  --status-verified: #1F5B48;
+  --status-verified-bg: #DFECE6;
+  --status-caution: #8E6114;
+  --status-caution-bg: #F4EAD4;
+  --status-risk: #A34129;
+  --status-risk-bg: #F4E0DA;
+
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.dark {
+  --bg-canvas: #0E1614;
+  --bg-surface: #14201D;
+  --bg-elevated: #1A2925;
+  --bg-subtle: #1D2D29;
+  --bg-rail: #0B1210;
+  --bg-rail-hover: #182924;
+  --ink-rail: #EDF1EC;
+  --ink-rail-muted: #8FA398;
+
+  --ink: #E8ECE7;
+  --ink-secondary: #C1CCC4;
+  --ink-muted: #8E9E96;
+  --border-hairline: #273833;
+  --border-strong: #3A5049;
+
+  --forest: #5FA08C;
+  --forest-soft: #1B332C;
+  --sage: #8CA28D;
+  --terracotta: #DE8566;
+  --amber: #E5B763;
+
+  --hazard-heat: #E48562;
+  --hazard-heat-bg: #2E1E18;
+  --hazard-flood: #6BA7CC;
+  --hazard-flood-bg: #162630;
+  --hazard-drought: #E2B355;
+  --hazard-drought-bg: #2C2515;
+  --hazard-cyclone: #62B4AF;
+  --hazard-cyclone-bg: #142B2A;
+
+  --status-verified: #6EBFA2;
+  --status-verified-bg: #142D25;
+  --status-caution: #E5B763;
+  --status-caution-bg: #2D2514;
+  --status-risk: #E98972;
+  --status-risk-bg: #311D18;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom hairline scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-muted);
+}
+
+/* Editorial cartographic Leaflet styling */
+.ecovia-map-wrapper .leaflet-container {
+  background: var(--bg-subtle);
+  font-family: var(--font-body);
+  outline: none;
+}
+
+.dark .ecovia-map-wrapper .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
+
+.ecovia-map-wrapper .leaflet-control-attribution {
+  background: color-mix(in srgb, var(--bg-elevated) 88%, transparent) !important;
+  color: var(--ink-muted) !important;
+  font-family: var(--font-mono) !important;
+  font-size: 9px !important;
+  padding: 2px 6px !important;
+  border-top: 1px solid var(--border-hairline);
+  border-left: 1px solid var(--border-hairline);
+}
+
+.ecovia-map-wrapper .leaflet-control-attribution a {
+  color: var(--ink-secondary) !important;
+  text-decoration: underline;
+}
+
+.ecovia-map-wrapper .leaflet-tooltip.ecovia-tooltip {
+  background: var(--bg-elevated);
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+  border-radius: 2px;
+  box-shadow: 0 4px 14px rgba(14, 22, 20, 0.14);
+  font-family: var(--font-body);
+  font-size: 11px;
+  line-height: 1.35;
+  padding: 6px 9px;
+}
+
+.ecovia-map-wrapper .leaflet-tooltip-top.ecovia-tooltip::before {
+  border-top-color: var(--border-strong);
+}
+
+.ecovia-map-wrapper .leaflet-tooltip-bottom.ecovia-tooltip::before {
+  border-bottom-color: var(--border-strong);
+}
+
+/* Subtle selection halo transition for SVG markers */
+.ecovia-marker-root {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  transform-origin: center center;
+}
+
+.ecovia-marker-root:hover {
+  transform: scale(1.12);
+}
+
+.ecovia-marker-selected {
+  transform: scale(1.18);
+  z-index: 600 !important;
+}
+
+/* Focus ring accessibility */
+:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+}
+
+.dark :focus-visible {
+  outline-color: var(--amber);
+}
+
+/* Gentle panel reveal respecting reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes ecoviaFade {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .animate-ecovia-in {
+    animation: ecoviaFade 190ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+/* Subtle topographic dot-grid paper feel on subtle canvases */
+.carto-grid-bg {
+  background-image: radial-gradient(color-mix(in srgb, var(--border-strong) 42%, transparent) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Cyclone pulsing rings & watch ring (strictly respecting prefers-reduced-motion) */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes ecoviaCyclonePulse {
+    0% {
+      transform: translate(-50%, -50%) scale(0.55);
+      opacity: 0.78;
+    }
+    70% {
+      transform: translate(-50%, -50%) scale(1.45);
+      opacity: 0;
+    }
+    100% {
+      transform: translate(-50%, -50%) scale(1.45);
+      opacity: 0;
+    }
+  }
+  @keyframes ecoviaCycloneSpin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes ecoviaWatchBreath {
+    0%, 100% {
+      opacity: 0.9;
+      transform: translate(-50%, -50%) scale(1);
+    }
+    50% {
+      opacity: 0.55;
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+  }
+  .ecovia-cyclone-pulse-ring {
+    animation: ecoviaCyclonePulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  }
+  .ecovia-cyclone-pulse-ring-delayed {
+    animation: ecoviaCyclonePulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) 1.2s infinite;
+  }
+  .ecovia-cyclone-spiral {
+    animation: ecoviaCycloneSpin 10s linear infinite;
+  }
+  .ecovia-watch-ring {
+    animation: ecoviaWatchBreath 3.2s ease-in-out infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ecovia-cyclone-pulse-ring,
+  .ecovia-cyclone-pulse-ring-delayed,
+  .ecovia-cyclone-spiral,
+  .ecovia-watch-ring {
+    animation: none !important;
+  }
+}
+

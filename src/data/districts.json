@@ -1,0 +1,1705 @@
+[
+  {
+    "id": "visakhapatnam",
+    "name": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "regionLabel": "India / Andhra Pradesh / Visakhapatnam",
+    "center": { "lat": 17.7215, "lng": 83.2855 },
+    "defaultZoom": 12,
+    "elevationRangeM": "2 – 168 m above MSL",
+    "populationNote": "Coastal urban agglomerate (GVMC planning boundary)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Mixed coverage — corridor GIS pending",
+    "climateBrief": "Coastal humid-tropical city situated between the Eastern Ghats and the Bay of Bengal. Primary planning considerations include pre-monsoon coastal heat stress with high humidity, localised urban stormwater pooling along valley drains feeding the harbour and railway corridors, and periodic municipal reservoir storage fluctuations during delayed monsoon onset.",
+    "datasetNotice": "Illustrative demonstration series structured on regional climatological patterns. Polygons represent illustrative planning reference zones—not statutory floodlines or official hazard declarations.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 35.8,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Regional station reference available; ward-level thermal grid missing",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Coastal sea-breeze cooling lowers afternoon peaks near the shoreline relative to inland industrial valleys (Gajuwaka / Pendurthi). Station values do not capture street-level wet-bulb stress.",
+        "summary": "High relative humidity intensifies thermal discomfort between April and June even when dry-bulb readings remain below inland central India peaks. Inland transit corridors and asphalt-heavy school grounds experience prolonged afternoon radiative heat."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak monthly monsoon rainfall",
+        "indicatorUnit": "mm",
+        "indicatorValue": 248,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Low-lying reference basins sketched; stormwater invert GIS absent",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Drainage Reference · Requires GVMC / CWC Verification",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Reference basins shown on the map are illustrative planning polygons and do not represent calibrated 1-in-25 or 1-in-100 year inundation extents. High-tide backflow interaction requires hydrodynamic modelling.",
+        "summary": "Stormwater runoff from Kailasagiri and Simhachalam hill slopes concentrates into narrow urban geddas (drains) near Gnanapuram, Kancherapalem, and railway underpasses. Critical facilities on elevated terrain may still face indirect feeder-route exposure."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -1.1,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative catchment index; live reservoir telemetry not connected",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · Jal Shakti / APWRIMS Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Urban drinking water depends on multi-reservoir transfers (Yeleru, Raiwada, Meghadrigedda, Mudasarlova) outside local rainfall pixels. Local meteorological dryness does not automatically indicate municipal supply shortfall.",
+        "summary": "Extended dry spells between January and May elevate pressure on local overhead tanks, peri-urban borewells, and school storage reserves, particularly in outer hillside and industrial fringes."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "vsk-flood-gnanapuram",
+        "name": "Gnanapuram – Kancherapalem Low Basin",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative low-lying stormwater convergence area spanning railway approaches and major urban feeder roads between Kancherapalem and the central station.",
+        "sourceNote": "Illustrative planning polygon — requires LiDAR elevation and GVMC storm-drain verification.",
+        "coordinates": [[17.7278, 83.2625], [17.7312, 83.2810], [17.7265, 83.2975], [17.7172, 83.2998], [17.7145, 83.2840], [17.7185, 83.2650]]
+      },
+      {
+        "id": "vsk-flood-maharanipeta",
+        "name": "Down-Road Stormwater Collector Zone",
+        "hazard": "flood",
+        "classification": "Low-Lying Drainage Basin",
+        "description": "Illustrative depression corridor downslope of Maharanipeta and Jagadamba approaches toward the inner harbour edge.",
+        "sourceNote": "Illustrative planning polygon — verify against official tidal and drainage records.",
+        "coordinates": [[17.7135, 83.2980], [17.7158, 83.3075], [17.7082, 83.3105], [17.7042, 83.3005], [17.7095, 83.2952]]
+      },
+      {
+        "id": "vsk-heat-industrial",
+        "name": "Gajuwaka – Industrial Valley Heat Pocket",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative inland urban heat-retention zone characterised by reduced sea-breeze penetration, wide arterial asphalt, and dense built mass.",
+        "sourceNote": "Illustrative thermal reference polygon — not a calibrated Landsat LST contour.",
+        "coordinates": [[17.7080, 83.1950], [17.7125, 83.2310], [17.6860, 83.2385], [17.6765, 83.2100], [17.6880, 83.1890]]
+      },
+      {
+        "id": "vsk-heat-core",
+        "name": "Asilmetta – Station Urban Canopy Deficit",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative central transit and commercial cluster with high impervious surface fraction and pedestrian exposure during midday hours.",
+        "sourceNote": "Illustrative thermal reference polygon — ground sensor audit pending.",
+        "coordinates": [[17.7310, 83.2850], [17.7320, 83.3125], [17.7170, 83.3130], [17.7165, 83.2860]]
+      },
+      {
+        "id": "vsk-drought-mudasarlova",
+        "name": "Mudasarlova Fringe Catchment",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative semi-elevated watershed zone reflecting higher dry-season sensitivity of shallow surface storage and fringe tanker dependency.",
+        "sourceNote": "Illustrative indicator polygon — live reservoir inflow telemetry not linked.",
+        "coordinates": [[17.7820, 83.2810], [17.7840, 83.3175], [17.7560, 83.3205], [17.7540, 83.2865]]
+      },
+      {
+        "id": "vsk-drought-pendurthi",
+        "name": "Pendurthi Uplands Groundwater Zone",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative peri-urban belt relying on seasonal recharge and municipal tanker augmentation during late pre-monsoon months.",
+        "sourceNote": "Illustrative indicator polygon — borewell piezometer data required.",
+        "coordinates": [[17.8135, 83.1880], [17.8145, 83.2250], [17.7890, 83.2270], [17.7875, 83.1900]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 29.4, "baselineMaxTempC": 28.9, "rainfallMm": 9, "baselineRainfallMm": 11, "moistureIndex": -0.2, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 31.2, "baselineMaxTempC": 30.5, "rainfallMm": 12, "baselineRainfallMm": 10, "moistureIndex": -0.5, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 33.4, "baselineMaxTempC": 32.6, "rainfallMm": 18, "baselineRainfallMm": 14, "moistureIndex": -0.8, "heatAlertDays": 2 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 35.1, "baselineMaxTempC": 34.1, "rainfallMm": 24, "baselineRainfallMm": 21, "moistureIndex": -1.1, "heatAlertDays": 6 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 35.8, "baselineMaxTempC": 34.9, "rainfallMm": 56, "baselineRainfallMm": 52, "moistureIndex": -0.9, "heatAlertDays": 9 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 33.9, "baselineMaxTempC": 33.4, "rainfallMm": 112, "baselineRainfallMm": 118, "moistureIndex": 0.1, "heatAlertDays": 3 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 31.8, "baselineMaxTempC": 31.5, "rainfallMm": 148, "baselineRainfallMm": 139, "moistureIndex": 0.6, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 31.5, "baselineMaxTempC": 31.3, "rainfallMm": 162, "baselineRainfallMm": 154, "moistureIndex": 0.8, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 31.9, "baselineMaxTempC": 31.6, "rainfallMm": 194, "baselineRainfallMm": 176, "moistureIndex": 1.1, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 31.1, "baselineMaxTempC": 30.8, "rainfallMm": 248, "baselineRainfallMm": 225, "moistureIndex": 1.4, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 29.8, "baselineMaxTempC": 29.5, "rainfallMm": 96, "baselineRainfallMm": 88, "moistureIndex": 0.5, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 28.9, "baselineMaxTempC": 28.6, "rainfallMm": 18, "baselineRainfallMm": 16, "moistureIndex": 0.0, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "vsk-gap-1",
+        "area": "Urban drainage & road elevation",
+        "hazard": "flood",
+        "badge": "REQUIRES GIS VERIFICATION",
+        "reason": "Ward-level stormwater culvert dimensions, road crown heights, and tidal outfall gate schedules are not published in open vector GIS.",
+        "impact": "Cannot quantify exact water depth or confirm whether an intersecting feeder road becomes impassable.",
+        "nextStep": "Ingest GVMC stormwater master plan shapefiles and post-monsoon field-verified waterlogging points."
+      },
+      {
+        "id": "vsk-gap-2",
+        "area": "Hospital & school thermal microenvironment",
+        "hazard": "heat",
+        "badge": "LIMITED COVERAGE",
+        "reason": "No dense urban wet-bulb globe temperature (WBGT) sensor network exists across Gajuwaka, Pendurthi, and core city schools.",
+        "impact": "Coastal station averages may underestimate indoor classroom heat stress or humid heat index in poorly ventilated buildings.",
+        "nextStep": "Pair satellite land-surface temperature baselines with shaded courtyard logger audits."
+      },
+      {
+        "id": "vsk-gap-3",
+        "area": "Reservoir & ward water supply telemetry",
+        "hazard": "drought",
+        "badge": "LOW CONFIDENCE",
+        "reason": "Real-time storage volumes and distribution pressure logs for Yeleru, Raiwada, and Mudasarlova are not connected to this prototype.",
+        "impact": "Meteorological moisture indices cannot independently predict household tap-supply interruptions.",
+        "nextStep": "Connect APWRIMS / municipal bulk-supply release records via the ClimateDataProvider interface."
+      }
+    ]
+  },
+  {
+    "id": "chennai",
+    "name": "Chennai",
+    "state": "Tamil Nadu",
+    "regionLabel": "India / Tamil Nadu / Chennai",
+    "center": { "lat": 13.038, "lng": 80.232 },
+    "defaultZoom": 11,
+    "elevationRangeM": "2 – 18 m above MSL",
+    "populationNote": "Low-elevation deltaic coastal metropolis (GCC boundary)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — basin GIS partial",
+    "climateBrief": "Flat coastal plain shaped by the Cooum and Adyar river systems and the Northeast Monsoon (October–December). Primary planning concerns include low-gradient drainage bottlenecks across south Chennai marshland corridors, compound humid heat stress in May–June, and multi-reservoir dry-season storage dependence.",
+    "datasetNotice": "Illustrative demonstration dataset mirroring regional seasonal timing. Map zones are non-statutory reference polygons for planning exploration only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 37.9,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Citywide station reference available; canopy shade layers incomplete",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Dense concrete corridors west of Mount Road retain elevated nighttime minimum temperatures that station summaries mask.",
+        "summary": "Peak pre-monsoon heat arrives in May and persists through mid-June before southwest monsoon cloud cover eases daytime extremes."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Northeast Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 362,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Reference river/marsh corridors only; micro-drain maps pending",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Basin Reference · Requires GCC / CWC Verification",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Low topographic slope makes local inundation strongly dependent on pump uptime, canal desilting, and reservoir surplus release.",
+        "summary": "Concentrated November rainfall routinely tests stormwater corridors surrounding Adyar, Saidapet, and Velachery marsh margins."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -1.3,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative moisture index; live lake storage not integrated",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · CMWSSB / Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Desalination and inter-basin transfers partially buffer deficits, so local rainfall anomalies alone cannot predict supply cuts.",
+        "summary": "If Northeast Monsoon totals fall short, cumulative surface-storage stress builds sharply between April and August."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "chn-flood-adyar",
+        "name": "Adyar – Saidapet Floodplain Reference",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative floodplain corridor following the lower Adyar channel and crossing arterial bridges serving hospitals and schools.",
+        "sourceNote": "Illustrative planning polygon — verify against GCC / PWD official flood atlas.",
+        "coordinates": [[13.0280, 80.2050], [13.0245, 80.2360], [13.0160, 80.2640], [13.0040, 80.2600], [13.0110, 80.2280], [13.0160, 80.2000]]
+      },
+      {
+        "id": "chn-flood-velachery",
+        "name": "Velachery – Pallikaranai Margin",
+        "hazard": "flood",
+        "classification": "Low-Lying Drainage Basin",
+        "description": "Illustrative low-elevation basin bordering the wetland drainage outflow where arterial access routes converge.",
+        "sourceNote": "Illustrative planning polygon — requires drainage elevation verification.",
+        "coordinates": [[12.9890, 80.2070], [12.9905, 80.2360], [12.9660, 80.2380], [12.9645, 80.2090]]
+      },
+      {
+        "id": "chn-heat-central",
+        "name": "Central – Park Town Urban Heat Core",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative high-density transit and commercial footprint with limited midday shade.",
+        "sourceNote": "Illustrative thermal polygon — sensor validation pending.",
+        "coordinates": [[13.0950, 80.2580], [13.0960, 80.2840], [13.0680, 80.2840], [13.0680, 80.2580]]
+      },
+      {
+        "id": "chn-drought-west",
+        "name": "Chembarambakkam Intake Buffer",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative western catchment sensitivity reference zone tied to regional storage replenishment.",
+        "sourceNote": "Illustrative indicator polygon — live reservoir data not connected.",
+        "coordinates": [[13.0340, 80.0380], [13.0350, 80.0880], [12.9920, 80.0880], [12.9910, 80.0380]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 29.3, "baselineMaxTempC": 28.9, "rainfallMm": 21, "baselineRainfallMm": 24, "moistureIndex": 0.4, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 31.1, "baselineMaxTempC": 30.6, "rainfallMm": 8, "baselineRainfallMm": 7, "moistureIndex": -0.2, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 33.4, "baselineMaxTempC": 32.8, "rainfallMm": 4, "baselineRainfallMm": 6, "moistureIndex": -0.7, "heatAlertDays": 2 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 35.8, "baselineMaxTempC": 34.9, "rainfallMm": 14, "baselineRainfallMm": 15, "moistureIndex": -1.1, "heatAlertDays": 7 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 37.9, "baselineMaxTempC": 36.8, "rainfallMm": 38, "baselineRainfallMm": 36, "moistureIndex": -1.3, "heatAlertDays": 14 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 36.6, "baselineMaxTempC": 36.1, "rainfallMm": 62, "baselineRainfallMm": 58, "moistureIndex": -0.8, "heatAlertDays": 9 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 35.1, "baselineMaxTempC": 34.7, "rainfallMm": 96, "baselineRainfallMm": 92, "moistureIndex": -0.3, "heatAlertDays": 3 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 34.4, "baselineMaxTempC": 34.0, "rainfallMm": 124, "baselineRainfallMm": 129, "moistureIndex": 0.1, "heatAlertDays": 1 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 34.1, "baselineMaxTempC": 33.6, "rainfallMm": 138, "baselineRainfallMm": 141, "moistureIndex": 0.4, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 31.8, "baselineMaxTempC": 31.4, "rainfallMm": 268, "baselineRainfallMm": 259, "moistureIndex": 1.3, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 29.7, "baselineMaxTempC": 29.4, "rainfallMm": 362, "baselineRainfallMm": 340, "moistureIndex": 1.8, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 28.8, "baselineMaxTempC": 28.5, "rainfallMm": 164, "baselineRainfallMm": 152, "moistureIndex": 1.1, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "chn-gap-1",
+        "area": "Secondary stormwater canals",
+        "hazard": "flood",
+        "badge": "REQUIRES GIS VERIFICATION",
+        "reason": "Micro-drain connectivity and mobile pump deployment status are not linked to this reference workspace.",
+        "impact": "Corridor intersection flags cannot measure drainage clearance speed after heavy bursts.",
+        "nextStep": "Integrate GCC flood-mitigation GIS layers and street gauge alerts."
+      },
+      {
+        "id": "chn-gap-2",
+        "area": "Multi-reservoir water balance",
+        "hazard": "drought",
+        "badge": "LOW CONFIDENCE",
+        "reason": "No live feed from Poondi, Red Hills, Cholavaram, or Chembarambakkam reservoir storage tables.",
+        "impact": "Monthly moisture balance reflects local rainfall timing rather than actual municipal reserve weeks.",
+        "nextStep": "Attach daily reservoir storage CSV or CMWSSB open data API."
+      }
+    ]
+  },
+  {
+    "id": "nagpur",
+    "name": "Nagpur",
+    "state": "Maharashtra",
+    "regionLabel": "India / Maharashtra / Nagpur",
+    "center": { "lat": 21.138, "lng": 79.062 },
+    "defaultZoom": 12,
+    "elevationRangeM": "282 – 335 m above MSL",
+    "populationNote": "Inland semi-arid urban plateau (NMC planning boundary)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — heat action focus",
+    "climateBrief": "Inland Vidarbha urban centre characterised by extreme dry summer temperatures in April–May, concentrated July–August southwest monsoon downpours around urban lakes and nullahs (Nag river corridor), and prolonged seasonal dry periods impacting peri-urban water security.",
+    "datasetNotice": "Illustrative demonstration dataset mirroring central India seasonality. Polygon boundaries are illustrative planning reference zones only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 43.2,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Strong historical dry-bulb reference; roof-reflectivity inventory incomplete",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Informal settlements and tin-roofed schools experience significantly higher indoor radiant loads than shaded meteorological enclosures.",
+        "summary": "Severe dry heat defines March–June operations across transit hubs, outpatient queues, and daytime outdoor labour corridors."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Southwest Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 296,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Ambazari overflow and Nag nullah zones are illustrative only",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Nullah Reference · Requires NMC Verification",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Flash pooling from short-duration cloudbursts exceeds monthly averages and requires sub-hourly gauge data.",
+        "summary": "High-intensity July–August rain events concentrate rapidly along the Ambazari–Nag river drainage axis intersecting central bridges."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -1.5,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative balance index; Pench / Totladoh feeds not connected",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Municipal supply buffers depend heavily on regional dam storage outside the city boundary.",
+        "summary": "Seven low-rainfall months create elevated evaporative demand on local lakes, peri-urban wards, and school drinking-water storage."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "ngp-heat-sitabuldi",
+        "name": "Sitabuldi – Cotton Market Thermal Belt",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative central commercial and transit corridor with high daytime surface heat retention and exposed pedestrian feeder routes.",
+        "sourceNote": "Illustrative thermal polygon — local roof-albedo survey pending.",
+        "coordinates": [[21.1580, 79.0760], [21.1570, 79.1010], [21.1320, 79.1010], [21.1330, 79.0750]]
+      },
+      {
+        "id": "ngp-flood-ambazari",
+        "name": "Ambazari Outflow – Nag Corridor",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative urban drainage axis linking western lake outflow eastward through low bridge crossings.",
+        "sourceNote": "Illustrative planning polygon — verify against NMC flood-zone surveys.",
+        "coordinates": [[21.1360, 79.0310], [21.1390, 79.0680], [21.1270, 79.0695], [21.1225, 79.0320]]
+      },
+      {
+        "id": "ngp-drought-hingna",
+        "name": "Hingna Fringe Water Stress Belt",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative peri-urban industrial and residential margin experiencing elevated dry-season water demand.",
+        "sourceNote": "Illustrative indicator polygon — groundwater logger network pending.",
+        "coordinates": [[21.1060, 78.9520], [21.1070, 78.9950], [21.0790, 78.9960], [21.0785, 78.9530]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 29.1, "baselineMaxTempC": 28.6, "rainfallMm": 10, "baselineRainfallMm": 11, "moistureIndex": -0.5, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 32.4, "baselineMaxTempC": 31.8, "rainfallMm": 14, "baselineRainfallMm": 13, "moistureIndex": -0.8, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 36.8, "baselineMaxTempC": 36.0, "rainfallMm": 11, "baselineRainfallMm": 14, "moistureIndex": -1.1, "heatAlertDays": 5 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 41.0, "baselineMaxTempC": 40.1, "rainfallMm": 9, "baselineRainfallMm": 10, "moistureIndex": -1.4, "heatAlertDays": 13 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 43.2, "baselineMaxTempC": 42.3, "rainfallMm": 16, "baselineRainfallMm": 18, "moistureIndex": -1.5, "heatAlertDays": 19 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 38.4, "baselineMaxTempC": 37.9, "rainfallMm": 164, "baselineRainfallMm": 172, "moistureIndex": -0.2, "heatAlertDays": 6 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 32.1, "baselineMaxTempC": 31.8, "rainfallMm": 296, "baselineRainfallMm": 284, "moistureIndex": 1.3, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 31.0, "baselineMaxTempC": 30.8, "rainfallMm": 272, "baselineRainfallMm": 261, "moistureIndex": 1.4, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 32.3, "baselineMaxTempC": 31.9, "rainfallMm": 158, "baselineRainfallMm": 152, "moistureIndex": 0.7, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 32.6, "baselineMaxTempC": 32.2, "rainfallMm": 46, "baselineRainfallMm": 51, "moistureIndex": 0.1, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 30.4, "baselineMaxTempC": 30.0, "rainfallMm": 12, "baselineRainfallMm": 14, "moistureIndex": -0.3, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 28.5, "baselineMaxTempC": 28.1, "rainfallMm": 8, "baselineRainfallMm": 9, "moistureIndex": -0.4, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "ngp-gap-1",
+        "area": "Nullah bridge crest heights",
+        "hazard": "flood",
+        "badge": "REQUIRES GIS VERIFICATION",
+        "reason": "Cross-section surveys along Ambazari outflow and Nag river crossings are not ingested in open format.",
+        "impact": "Cannot model flash-spill duration across medical and industrial feeder corridors.",
+        "nextStep": "Add NMC stormwater drainage vector layers and real-time weir alerts."
+      },
+      {
+        "id": "ngp-gap-2",
+        "area": "Building cool-roof & shade inventory",
+        "hazard": "heat",
+        "badge": "LIMITED COVERAGE",
+        "reason": "No verified inventory of cool-roof coatings, misting stations, or backup water coolers at public schools.",
+        "impact": "District heat exposure cannot distinguish shaded from unshaded community campuses.",
+        "nextStep": "Coordinate municipal field audits linked to school facility IDs."
+      }
+    ]
+  },
+  {
+    "id": "delhi",
+    "name": "Delhi NCR",
+    "state": "Delhi",
+    "regionLabel": "India / Delhi / Delhi NCR",
+    "center": { "lat": 28.6139, "lng": 77.2090 },
+    "defaultZoom": 11,
+    "elevationRangeM": "205 – 318 m above MSL",
+    "populationNote": "National Capital Territory urban corridor (NCT / Yamuna plain)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — ward GIS pending",
+    "climateBrief": "Semi-arid continental capital facing severe dry heatwaves in May–June, episodic high-intensity monsoon waterlogging along arterial underpasses and the Yamuna floodplain, and heavy dependence on upstream canal and groundwater supplies during dry months.",
+    "datasetNotice": "Illustrative demonstration dataset mirroring northern plains seasonality. Reference polygons are non-statutory planning indicators only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 41.8,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Strong city station normals; informal-settlement WBGT missing",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Dense urban corridors experience elevated nighttime heat retention exceeding outer ridge station averages.",
+        "summary": "Prolonged heat spells from late April through June elevate health exposure for outdoor workers, rail commuters, and uncooled schools."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Southwest Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 244,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Yamuna floodplain reference sketched; sub-surface drain GIS absent",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Basin Reference · CWC / DDMA",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Backflow during high Yamuna discharge depends on barrage release schedules and real-time pump availability.",
+        "summary": "July–August bursts combine local arterial underpass pooling with seasonal floodplain sensitivity along ITO and eastern river approaches."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -1.4,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative index; live DJB canal transfer data absent",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Water supply is driven by inter-state river agreements rather than local rainfall totals alone.",
+        "summary": "Outer western zones such as Najafgarh face heightened groundwater depletion pressure during late spring."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "del-heat-central",
+        "name": "Paharganj – ITO Thermal Belt",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative high-density central transit and commercial footprint with intense midday radiant heat.",
+        "sourceNote": "Illustrative thermal polygon — sensor validation pending.",
+        "coordinates": [[28.656, 77.205], [28.655, 77.245], [28.618, 77.246], [28.618, 77.204]]
+      },
+      {
+        "id": "del-flood-yamuna",
+        "name": "Yamuna – ITO Floodplain Margin",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative low-elevation floodplain corridor bordering central river crossings.",
+        "sourceNote": "Illustrative planning polygon — verify against CWC/IFCD floodlines.",
+        "coordinates": [[28.652, 77.234], [28.652, 77.262], [28.600, 77.262], [28.600, 77.234]]
+      },
+      {
+        "id": "del-drought-najafgarh",
+        "name": "Najafgarh Aquifer Stress Belt",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative southwestern zone with elevated seasonal groundwater extraction stress.",
+        "sourceNote": "Illustrative indicator polygon — piezometer telemetry pending.",
+        "coordinates": [[28.636, 76.968], [28.636, 77.032], [28.584, 77.032], [28.584, 76.968]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 21.1, "baselineMaxTempC": 20.6, "rainfallMm": 19, "baselineRainfallMm": 21, "moistureIndex": -0.3, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 24.4, "baselineMaxTempC": 23.8, "rainfallMm": 22, "baselineRainfallMm": 20, "moistureIndex": -0.4, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 30.8, "baselineMaxTempC": 29.9, "rainfallMm": 16, "baselineRainfallMm": 18, "moistureIndex": -0.8, "heatAlertDays": 1 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 37.2, "baselineMaxTempC": 36.2, "rainfallMm": 12, "baselineRainfallMm": 14, "moistureIndex": -1.2, "heatAlertDays": 7 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 41.8, "baselineMaxTempC": 40.6, "rainfallMm": 28, "baselineRainfallMm": 25, "moistureIndex": -1.4, "heatAlertDays": 16 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 40.1, "baselineMaxTempC": 39.2, "rainfallMm": 84, "baselineRainfallMm": 78, "moistureIndex": -0.7, "heatAlertDays": 11 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 35.4, "baselineMaxTempC": 34.8, "rainfallMm": 228, "baselineRainfallMm": 210, "moistureIndex": 0.9, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 34.2, "baselineMaxTempC": 33.7, "rainfallMm": 244, "baselineRainfallMm": 232, "moistureIndex": 1.1, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 34.6, "baselineMaxTempC": 34.1, "rainfallMm": 126, "baselineRainfallMm": 121, "moistureIndex": 0.4, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 33.1, "baselineMaxTempC": 32.6, "rainfallMm": 18, "baselineRainfallMm": 19, "moistureIndex": -0.4, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 28.4, "baselineMaxTempC": 27.9, "rainfallMm": 6, "baselineRainfallMm": 7, "moistureIndex": -0.6, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 23.0, "baselineMaxTempC": 22.5, "rainfallMm": 9, "baselineRainfallMm": 10, "moistureIndex": -0.4, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "del-gap-1",
+        "area": "Arterial underpass drainage telemetry",
+        "hazard": "flood",
+        "badge": "REQUIRES GIS VERIFICATION",
+        "reason": "Automated water-depth gauges at rail/road underpasses are not connected to open vector feeds.",
+        "impact": "Cannot differentiate short ponding from prolonged corridor closure.",
+        "nextStep": "Integrate PWD/DDMA pump-station logs and underpass elevation GIS."
+      },
+      {
+        "id": "del-gap-2",
+        "area": "Outdoor labour & ward WBGT grid",
+        "hazard": "heat",
+        "badge": "LIMITED COVERAGE",
+        "reason": "Station readings omit localised asphalt and high-density housing heat loads.",
+        "impact": "Hospital outpatient peaks and school courtyard risks may be underestimated.",
+        "nextStep": "Deploy low-cost shade/radiant loggers across transit and school corridors."
+      }
+    ]
+  },
+  {
+    "id": "mumbai",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "regionLabel": "India / Maharashtra / Mumbai",
+    "center": { "lat": 19.0760, "lng": 72.8777 },
+    "defaultZoom": 11,
+    "elevationRangeM": "0 – 14 m above MSL (core plains)",
+    "populationNote": "Coastal island-city and suburban peninsula (BMC boundary)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — tidal GIS pending",
+    "climateBrief": "High-density coastal peninsula dominated by intense June–September Southwest Monsoon rainfall, tidal-lock drainage constraints along the Mithi river and rail corridors, humid coastal heat stress before monsoon onset, and dependence on upland lake catchments for municipal water.",
+    "datasetNotice": "Illustrative demonstration dataset reflecting coastal western India rainfall patterns. Polygons are illustrative planning references only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 34.4,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Santacruz/Colaba coastal reference; ward humidity grid absent",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Dry-bulb highs appear moderate, yet persistent humidity yields elevated heat-index stress in March–May.",
+        "summary": "Warm, humid pre-monsoon conditions intensify thermal strain in crowded suburban rail approaches and high-density housing."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Southwest Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 840,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Illustrative rail/Mithi basins only; high-tide gate data absent",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Drainage Reference · BMC / CWC",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Coincident spring high tides significantly alter drainage outflow along Hindmata, Kurla, and Dadar rail segments.",
+        "summary": "Extreme monsoon bursts frequently overwhelm low-lying transit corridors connecting Parel hospitals, rail hubs, and eastern suburbs."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -0.9,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative index; seven-lake reservoir feeds not linked",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Water reserves come from distant Western Ghats dams (Vihar, Tulsi, Bhatsa, Tansa) outside urban rainfall cells.",
+        "summary": "Delayed June monsoon onset reduces municipal reserve margins across peripheral hill and eastern suburban zones."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "mum-flood-mithi",
+        "name": "Kurla – Mithi Corridor Low Basin",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative estuarine drainage corridor intersecting eastern rail and arterial road links.",
+        "sourceNote": "Illustrative planning polygon — verify against BMC stormwater flood atlas.",
+        "coordinates": [[19.086, 72.862], [19.086, 72.902], [19.054, 72.902], [19.054, 72.862]]
+      },
+      {
+        "id": "mum-flood-hindmata",
+        "name": "Hindmata – Dadar Depression Zone",
+        "hazard": "flood",
+        "classification": "Low-Lying Drainage Basin",
+        "description": "Illustrative central island-city pooling saucer near hospital and rail interchanges.",
+        "sourceNote": "Illustrative planning polygon — requires tide-adjusted GIS survey.",
+        "coordinates": [[19.026, 72.836], [19.026, 72.858], [19.006, 72.858], [19.006, 72.836]]
+      },
+      {
+        "id": "mum-heat-parel",
+        "name": "Lower Parel – Dadar Dense Core",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative high-rise and transit cluster with reduced cross-ventilation.",
+        "sourceNote": "Illustrative thermal polygon — wet-bulb sensor network pending.",
+        "coordinates": [[19.028, 72.825], [19.028, 72.860], [18.995, 72.860], [18.995, 72.825]]
+      },
+      {
+        "id": "mum-drought-bhandup",
+        "name": "Eastern Fringe Distribution Buffer",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative utility distribution sensitivity zone dependent on upland dam conveyance.",
+        "sourceNote": "Illustrative indicator polygon — live BMC lake storage not connected.",
+        "coordinates": [[19.170, 72.905], [19.170, 72.950], [19.132, 72.950], [19.132, 72.905]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 30.8, "baselineMaxTempC": 30.3, "rainfallMm": 1, "baselineRainfallMm": 2, "moistureIndex": -0.6, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 31.6, "baselineMaxTempC": 31.0, "rainfallMm": 1, "baselineRainfallMm": 1, "moistureIndex": -0.8, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 33.1, "baselineMaxTempC": 32.5, "rainfallMm": 0, "baselineRainfallMm": 1, "moistureIndex": -0.9, "heatAlertDays": 2 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 33.8, "baselineMaxTempC": 33.1, "rainfallMm": 2, "baselineRainfallMm": 2, "moistureIndex": -0.9, "heatAlertDays": 3 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 34.4, "baselineMaxTempC": 33.6, "rainfallMm": 18, "baselineRainfallMm": 16, "moistureIndex": -0.7, "heatAlertDays": 4 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 32.4, "baselineMaxTempC": 31.9, "rainfallMm": 536, "baselineRainfallMm": 510, "moistureIndex": 1.4, "heatAlertDays": 0 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 30.2, "baselineMaxTempC": 29.9, "rainfallMm": 840, "baselineRainfallMm": 798, "moistureIndex": 2.0, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 29.9, "baselineMaxTempC": 29.7, "rainfallMm": 584, "baselineRainfallMm": 558, "moistureIndex": 1.8, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 30.8, "baselineMaxTempC": 30.5, "rainfallMm": 342, "baselineRainfallMm": 328, "moistureIndex": 1.3, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 33.2, "baselineMaxTempC": 32.8, "rainfallMm": 86, "baselineRainfallMm": 82, "moistureIndex": 0.2, "heatAlertDays": 2 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 33.4, "baselineMaxTempC": 32.9, "rainfallMm": 14, "baselineRainfallMm": 15, "moistureIndex": -0.3, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 31.9, "baselineMaxTempC": 31.5, "rainfallMm": 3, "baselineRainfallMm": 4, "moistureIndex": -0.5, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "mum-gap-1",
+        "area": "Tidal-gate & pumping-station schedule",
+        "hazard": "flood",
+        "badge": "REQUIRES GIS VERIFICATION",
+        "reason": "Real-time outfall tide levels and holding-pond telemetry are not integrated.",
+        "impact": "Static polygons cannot reflect hourly flood clearance under spring-tide conditions.",
+        "nextStep": "Connect municipal SWD telemetry and tide-table APIs."
+      },
+      {
+        "id": "mum-gap-2",
+        "area": "Seven-lake bulk water balance",
+        "hazard": "drought",
+        "badge": "LOW CONFIDENCE",
+        "reason": "Upstream dam storage volumes outside city boundaries are not connected.",
+        "impact": "Local rainfall index does not represent municipal cut schedules.",
+        "nextStep": "Link official BMC daily lake-level bulletins."
+      }
+    ]
+  },
+  {
+    "id": "bengaluru",
+    "name": "Bengaluru",
+    "state": "Karnataka",
+    "regionLabel": "India / Karnataka / Bengaluru",
+    "center": { "lat": 12.9716, "lng": 77.5946 },
+    "defaultZoom": 11,
+    "elevationRangeM": "870 – 960 m above MSL",
+    "populationNote": "High-elevation Deccan plateau metro (BBMP planning area)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — lake chain GIS pending",
+    "climateBrief": "Elevated plateau city moderated by altitude yet experiencing rising warm-season peaks, rapid urban stormwater runoff across interconnected lake valleys (rajakaluves) in east/south zones, and acute seasonal groundwater dependency in rapidly growing outer wards.",
+    "datasetNotice": "Illustrative demonstration dataset mirroring southern plateau seasonality. Map zones are illustrative planning references only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 34.8,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "City station reference available; canopy loss grid partial",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Historic tree-lined central zones remain noticeably cooler than unshaded concrete outer corridors.",
+        "summary": "Warm March–May afternoons increasingly strain classrooms and transit stations lacking shaded waiting bays or drinking water."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak convective rain month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 218,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Bellandur valley reference only; rajakaluve GIS pending",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Valley Reference · BBMP / KSNDMC",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Short convective downpours cause rapid localised overflow not captured by monthly totals.",
+        "summary": "Interconnected lake-valley drains along Bellandur and central low spots experience peak pooling in September–October."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -1.4,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative index; Cauvery transfer & borewell telemetry absent",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · BWSSB / Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Outer wards rely heavily on private tankers and deep borewells outside municipal rain-gauge summaries.",
+        "summary": "Dry spells between January and April rapidly heighten potable water stress across northern and peripheral communities."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "blr-flood-bellandur",
+        "name": "Bellandur – Lake Valley Corridor",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative eastern stormwater valley basin linking urban drains and arterial road crossings.",
+        "sourceNote": "Illustrative planning polygon — verify against KSNDMC rajakaluve atlas.",
+        "coordinates": [[12.942, 77.652], [12.942, 77.702], [12.912, 77.702], [12.912, 77.652]]
+      },
+      {
+        "id": "blr-heat-core",
+        "name": "Majestic – KR Market Thermal Core",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative transit and commercial hub with high daytime pavement exposure.",
+        "sourceNote": "Illustrative thermal polygon — sensor audit pending.",
+        "coordinates": [[12.990, 77.556], [12.990, 77.590], [12.956, 77.590], [12.956, 77.556]]
+      },
+      {
+        "id": "blr-drought-yelahanka",
+        "name": "Yelahanka Outer Aquifer Stress Zone",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative northern peri-urban belt facing dry-season borewell drawdown.",
+        "sourceNote": "Illustrative indicator polygon — groundwater logger network pending.",
+        "coordinates": [[13.122, 77.568], [13.122, 77.624], [13.076, 77.624], [13.076, 77.568]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 27.6, "baselineMaxTempC": 27.2, "rainfallMm": 4, "baselineRainfallMm": 5, "moistureIndex": -0.7, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 30.2, "baselineMaxTempC": 29.7, "rainfallMm": 8, "baselineRainfallMm": 7, "moistureIndex": -0.9, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 33.4, "baselineMaxTempC": 32.6, "rainfallMm": 14, "baselineRainfallMm": 12, "moistureIndex": -1.2, "heatAlertDays": 2 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 34.8, "baselineMaxTempC": 33.9, "rainfallMm": 46, "baselineRainfallMm": 42, "moistureIndex": -1.4, "heatAlertDays": 5 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 33.6, "baselineMaxTempC": 32.9, "rainfallMm": 112, "baselineRainfallMm": 106, "moistureIndex": -0.4, "heatAlertDays": 2 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 29.8, "baselineMaxTempC": 29.4, "rainfallMm": 96, "baselineRainfallMm": 94, "moistureIndex": 0.1, "heatAlertDays": 0 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 28.4, "baselineMaxTempC": 28.1, "rainfallMm": 118, "baselineRainfallMm": 112, "moistureIndex": 0.4, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 28.2, "baselineMaxTempC": 27.9, "rainfallMm": 144, "baselineRainfallMm": 136, "moistureIndex": 0.7, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 28.9, "baselineMaxTempC": 28.5, "rainfallMm": 218, "baselineRainfallMm": 204, "moistureIndex": 1.3, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 28.4, "baselineMaxTempC": 28.1, "rainfallMm": 176, "baselineRainfallMm": 168, "moistureIndex": 1.0, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 27.1, "baselineMaxTempC": 26.8, "rainfallMm": 58, "baselineRainfallMm": 56, "moistureIndex": 0.2, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 26.5, "baselineMaxTempC": 26.2, "rainfallMm": 14, "baselineRainfallMm": 15, "moistureIndex": -0.3, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "blr-gap-1",
+        "area": "Stormwater drain & lake surplus telemetry",
+        "hazard": "flood",
+        "badge": "REQUIRES GIS VERIFICATION",
+        "reason": "Encroachment/culvert choke points across valley corridors require field verification.",
+        "impact": "Monthly precipitation does not capture flash road submergence.",
+        "nextStep": "Integrate KSNDMC telemetric rain-gauge feeds."
+      },
+      {
+        "id": "blr-gap-2",
+        "area": "Ward borewell piezometer coverage",
+        "hazard": "drought",
+        "badge": "LOW CONFIDENCE",
+        "reason": "Private groundwater extraction data is absent in outer municipal wards.",
+        "impact": "Cannot quantify tanker-supply exposure per school or clinic.",
+        "nextStep": "Connect BWSSB / groundwater board observation wells."
+      }
+    ]
+  },
+  {
+    "id": "kolkata",
+    "name": "Kolkata",
+    "state": "West Bengal",
+    "regionLabel": "India / West Bengal / Kolkata",
+    "center": { "lat": 22.5726, "lng": 88.3639 },
+    "defaultZoom": 11,
+    "elevationRangeM": "1.5 – 9 m above MSL",
+    "populationNote": "Low-lying Hooghly deltaic metropolis (KMC boundary)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — drainage GIS partial",
+    "climateBrief": "Flat tidal deltaic city between the Hooghly River and East Kolkata Wetlands. Key planning issues include intense humid heat in April–May, slow-draining monsoon waterlogging intensified by Hooghly tide levels, and localised drinking-water salinity or dry-season pressure on outer fringes.",
+    "datasetNotice": "Illustrative demonstration dataset reflecting eastern deltaic seasonality. Map polygons are illustrative references only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 37.2,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Alipore station reference available; street WBGT grid absent",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Extremely high pre-monsoon humidity produces oppressive perceived heat above dry-bulb temperatures.",
+        "summary": "Dense masonry neighborhoods and transit corridors experience prolonged heat discomfort between April and early June."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Southwest Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 384,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Illustrative wetland-margin & river corridors only",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Drainage Reference · KMC / CWC",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Outfall lock-gates along the Hooghly must close during high tide, slowing drainage clearance.",
+        "summary": "Heavy July–August monsoon rain routinely creates standing water along low eastern corridors and central transit links."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -0.7,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative balance index; treatment-plant pressure data absent",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "River-fed supply buffers overall volume, yet dry months raise shallow-aquifer stress in outer wards.",
+        "summary": "Winter–spring dry intervals remain moderate compared with western India, though localized storage pressure rises in April."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "kol-flood-dhapa",
+        "name": "East Wetland – Dhapa Outfall Basin",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative low-elevation eastern drainage basin adjacent to wetland channels.",
+        "sourceNote": "Illustrative planning polygon — verify against KMC SWD records.",
+        "coordinates": [[22.568, 88.392], [22.568, 88.445], [22.528, 88.445], [22.528, 88.392]]
+      },
+      {
+        "id": "kol-heat-howrah",
+        "name": "Howrah – Central Market Thermal Belt",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative dense commercial and rail interchange area with intense daytime heat load.",
+        "sourceNote": "Illustrative thermal polygon — sensor validation pending.",
+        "coordinates": [[22.598, 88.332], [22.598, 88.374], [22.558, 88.374], [22.558, 88.332]]
+      },
+      {
+        "id": "kol-drought-east",
+        "name": "Fringe Shallow Aquifer Sensitivity Zone",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative dry-season demand sensitivity margin in outer suburban zones.",
+        "sourceNote": "Illustrative indicator polygon — groundwater logs pending.",
+        "coordinates": [[22.592, 88.415], [22.592, 88.458], [22.556, 88.458], [22.556, 88.415]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 26.8, "baselineMaxTempC": 26.3, "rainfallMm": 12, "baselineRainfallMm": 14, "moistureIndex": -0.3, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 30.1, "baselineMaxTempC": 29.5, "rainfallMm": 24, "baselineRainfallMm": 22, "moistureIndex": -0.3, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 34.4, "baselineMaxTempC": 33.7, "rainfallMm": 34, "baselineRainfallMm": 31, "moistureIndex": -0.5, "heatAlertDays": 3 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 37.2, "baselineMaxTempC": 36.2, "rainfallMm": 54, "baselineRainfallMm": 51, "moistureIndex": -0.7, "heatAlertDays": 9 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 36.4, "baselineMaxTempC": 35.6, "rainfallMm": 134, "baselineRainfallMm": 128, "moistureIndex": 0.1, "heatAlertDays": 7 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 34.2, "baselineMaxTempC": 33.8, "rainfallMm": 302, "baselineRainfallMm": 288, "moistureIndex": 1.1, "heatAlertDays": 2 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 32.3, "baselineMaxTempC": 32.0, "rainfallMm": 384, "baselineRainfallMm": 366, "moistureIndex": 1.6, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 32.1, "baselineMaxTempC": 31.8, "rainfallMm": 352, "baselineRainfallMm": 340, "moistureIndex": 1.5, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 32.6, "baselineMaxTempC": 32.2, "rainfallMm": 284, "baselineRainfallMm": 272, "moistureIndex": 1.2, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 32.0, "baselineMaxTempC": 31.6, "rainfallMm": 148, "baselineRainfallMm": 142, "moistureIndex": 0.6, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 29.8, "baselineMaxTempC": 29.4, "rainfallMm": 24, "baselineRainfallMm": 26, "moistureIndex": 0.0, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 27.1, "baselineMaxTempC": 26.7, "rainfallMm": 8, "baselineRainfallMm": 9, "moistureIndex": -0.2, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "kol-gap-1",
+        "area": "Hooghly tidal lock-gate schedules",
+        "hazard": "flood",
+        "badge": "REQUIRES GIS VERIFICATION",
+        "reason": "Sewerage pump discharge and tidal lock closures are not ingested in open format.",
+        "impact": "Cannot calculate post-storm water clearance duration.",
+        "nextStep": "Integrate KMC pumping station telemetry."
+      }
+    ]
+  },
+  {
+    "id": "hyderabad",
+    "name": "Hyderabad",
+    "state": "Telangana",
+    "regionLabel": "India / Telangana / Hyderabad",
+    "center": { "lat": 17.3850, "lng": 78.4867 },
+    "defaultZoom": 11,
+    "elevationRangeM": "480 – 610 m above MSL",
+    "populationNote": "Inland Deccan plateau metropolis (GHMC boundary)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — Musi corridor pending",
+    "climateBrief": "Semi-arid inland plateau shaped by intense April–May heat, rapid stormwater runoff across historic tank chains and the Musi River corridor during late monsoon bursts, and multi-reservoir dry-season water management.",
+    "datasetNotice": "Illustrative demonstration dataset reflecting Deccan plateau seasonality. Map zones are illustrative references only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 40.2,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Citywide station reference available; canopy shade layers incomplete",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Granite outcrops and dense old-city masonry retain elevated evening radiant temperatures.",
+        "summary": "High dry heat peaks in May across central transit corridors and older hospital/school approaches."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Southwest Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 212,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Musi reference corridor only; nala cross-sections absent",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Basin Reference · GHMC / CWC",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Extreme single-day rainfall bursts far exceed monthly averages in August–October.",
+        "summary": "Runoff converges along Musi river margins and low bridge approaches between Osmania and southeastern wards."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -1.3,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative index; live reservoir telemetry not connected",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "City supply relies on Krishna and Godavari inter-basin pipelines not captured by local rain cells.",
+        "summary": "Prolonged dry spring months increase tanker dependency in outer southern and western belts."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "hyd-flood-musi",
+        "name": "Musi Central River Corridor",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative urban river depression corridor serving old-city hospitals and bridges.",
+        "sourceNote": "Illustrative planning polygon — verify against GHMC/HMDA flood atlas.",
+        "coordinates": [[17.386, 78.458], [17.386, 78.512], [17.362, 78.512], [17.362, 78.458]]
+      },
+      {
+        "id": "hyd-heat-sec",
+        "name": "Secunderabad – Central Thermal Core",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative dense rail and commercial cluster with high impervious surface fraction.",
+        "sourceNote": "Illustrative thermal polygon — ground sensor audit pending.",
+        "coordinates": [[17.448, 78.485], [17.448, 78.522], [17.416, 78.522], [17.416, 78.485]]
+      },
+      {
+        "id": "hyd-drought-himayat",
+        "name": "Himayat Sagar Fringe Catchment",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative catchment sensitivity margin tied to seasonal lake replenishment.",
+        "sourceNote": "Illustrative indicator polygon — live storage telemetry pending.",
+        "coordinates": [[17.350, 78.338], [17.350, 78.395], [17.302, 78.395], [17.302, 78.338]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 29.4, "baselineMaxTempC": 28.9, "rainfallMm": 8, "baselineRainfallMm": 9, "moistureIndex": -0.5, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 32.8, "baselineMaxTempC": 32.1, "rainfallMm": 10, "baselineRainfallMm": 10, "moistureIndex": -0.8, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 36.4, "baselineMaxTempC": 35.6, "rainfallMm": 14, "baselineRainfallMm": 15, "moistureIndex": -1.1, "heatAlertDays": 4 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 38.8, "baselineMaxTempC": 38.0, "rainfallMm": 22, "baselineRainfallMm": 21, "moistureIndex": -1.3, "heatAlertDays": 10 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 40.2, "baselineMaxTempC": 39.3, "rainfallMm": 36, "baselineRainfallMm": 34, "moistureIndex": -1.2, "heatAlertDays": 14 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 35.1, "baselineMaxTempC": 34.5, "rainfallMm": 118, "baselineRainfallMm": 112, "moistureIndex": 0.1, "heatAlertDays": 2 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 31.2, "baselineMaxTempC": 30.8, "rainfallMm": 182, "baselineRainfallMm": 174, "moistureIndex": 0.8, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 30.4, "baselineMaxTempC": 30.1, "rainfallMm": 212, "baselineRainfallMm": 202, "moistureIndex": 1.1, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 30.9, "baselineMaxTempC": 30.6, "rainfallMm": 168, "baselineRainfallMm": 162, "moistureIndex": 0.8, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 31.0, "baselineMaxTempC": 30.6, "rainfallMm": 94, "baselineRainfallMm": 92, "moistureIndex": 0.3, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 29.5, "baselineMaxTempC": 29.1, "rainfallMm": 22, "baselineRainfallMm": 24, "moistureIndex": -0.2, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 28.6, "baselineMaxTempC": 28.2, "rainfallMm": 6, "baselineRainfallMm": 7, "moistureIndex": -0.4, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "hyd-gap-1",
+        "area": "Nala & historic tank surplus GIS",
+        "hazard": "flood",
+        "badge": "REQUIRES GIS VERIFICATION",
+        "reason": "Cross-sectional drain dimensions and culvert bottlenecks are pending vector ingest.",
+        "impact": "Flash urban pooling cannot be accurately delimited.",
+        "nextStep": "Integrate GHMC storm-drain GIS and local AWS gauges."
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad",
+    "name": "Ahmedabad",
+    "state": "Gujarat",
+    "regionLabel": "India / Gujarat / Ahmedabad",
+    "center": { "lat": 23.0225, "lng": 72.5714 },
+    "defaultZoom": 11,
+    "elevationRangeM": "48 – 60 m above MSL",
+    "populationNote": "Semi-arid Sabarmati riverfront city (AMC boundary)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — heat action pioneer",
+    "climateBrief": "Hot semi-arid western metropolis experiencing some of India's most severe pre-monsoon heatwaves, short-duration intense monsoon pooling along low Sabarmati approaches, and high seasonal evaporative demand.",
+    "datasetNotice": "Illustrative demonstration dataset reflecting western India semi-arid seasonality. Reference polygons are illustrative only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 42.6,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Strong Heat Action Plan reference; micro-scale shade gaps remain",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Dense old-city quarters and eastern industrial belts show sharp thermal contrast relative to riverfront shade.",
+        "summary": "Peak April–May dry heat drives municipal cooling-centre planning, cool-roof retrofits, and hospital heat-ward preparedness."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Southwest Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 292,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Illustrative Sabarmati margin & underpass zones",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Drainage Reference · AMC / CWC",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Sudden monsoon depressions release bursts exceeding monthly totals along flat eastern drains.",
+        "summary": "Underpasses and river-margin corridors experience short-term access sensitivity during July–August rain spells."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -1.6,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative index; Narmada canal allocation not linked",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Bulk municipal supply relies on Narmada canal conveyance rather than local rainfall alone.",
+        "summary": "Eight low-rainfall months create high evaporative demand on industrial and peri-urban storage networks."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "amd-heat-east",
+        "name": "Kalupur – Asarwa Urban Heat Core",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative dense old-city, station, and hospital approach thermal pocket.",
+        "sourceNote": "Illustrative thermal polygon — cool-roof GIS pending.",
+        "coordinates": [[23.062, 72.586], [23.062, 72.620], [23.016, 72.620], [23.016, 72.586]]
+      },
+      {
+        "id": "amd-flood-river",
+        "name": "Sabarmati Central Approach Margin",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative low riverfront depression zone along central bridge corridors.",
+        "sourceNote": "Illustrative planning polygon — verify against AMC drainage atlas.",
+        "coordinates": [[23.046, 72.564], [23.046, 72.586], [23.012, 72.586], [23.012, 72.564]]
+      },
+      {
+        "id": "amd-drought-vatva",
+        "name": "Vatva Fringe Water Stress Belt",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative southern industrial and residential dry-season water sensitivity zone.",
+        "sourceNote": "Illustrative indicator polygon — live utility data not connected.",
+        "coordinates": [[22.978, 72.608], [22.978, 72.660], [22.936, 72.660], [22.936, 72.608]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 28.4, "baselineMaxTempC": 27.9, "rainfallMm": 2, "baselineRainfallMm": 2, "moistureIndex": -0.7, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 31.8, "baselineMaxTempC": 31.1, "rainfallMm": 1, "baselineRainfallMm": 1, "moistureIndex": -1.0, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 36.4, "baselineMaxTempC": 35.6, "rainfallMm": 1, "baselineRainfallMm": 2, "moistureIndex": -1.3, "heatAlertDays": 4 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 40.8, "baselineMaxTempC": 39.9, "rainfallMm": 2, "baselineRainfallMm": 2, "moistureIndex": -1.5, "heatAlertDays": 12 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 42.6, "baselineMaxTempC": 41.7, "rainfallMm": 12, "baselineRainfallMm": 11, "moistureIndex": -1.6, "heatAlertDays": 18 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 39.2, "baselineMaxTempC": 38.4, "rainfallMm": 108, "baselineRainfallMm": 102, "moistureIndex": -0.4, "heatAlertDays": 8 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 33.4, "baselineMaxTempC": 33.0, "rainfallMm": 292, "baselineRainfallMm": 278, "moistureIndex": 1.1, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 32.1, "baselineMaxTempC": 31.8, "rainfallMm": 224, "baselineRainfallMm": 212, "moistureIndex": 0.9, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 33.8, "baselineMaxTempC": 33.4, "rainfallMm": 102, "baselineRainfallMm": 96, "moistureIndex": 0.2, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 36.1, "baselineMaxTempC": 35.5, "rainfallMm": 14, "baselineRainfallMm": 14, "moistureIndex": -0.6, "heatAlertDays": 3 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 33.2, "baselineMaxTempC": 32.7, "rainfallMm": 6, "baselineRainfallMm": 6, "moistureIndex": -0.7, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 29.5, "baselineMaxTempC": 29.0, "rainfallMm": 1, "baselineRainfallMm": 2, "moistureIndex": -0.7, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "amd-gap-1",
+        "area": "Ward-level cool-roof adoption tracking",
+        "hazard": "heat",
+        "badge": "LIMITED COVERAGE",
+        "reason": "Publicly mapped building roof-albedo layers are incomplete for eastern wards.",
+        "impact": "Cannot isolate indoor thermal advantage across individual schools.",
+        "nextStep": "Attach municipal roof-audit GeoJSON layer."
+      }
+    ]
+  },
+  {
+    "id": "jaipur",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "regionLabel": "India / Rajasthan / Jaipur",
+    "center": { "lat": 26.9124, "lng": 75.7873 },
+    "defaultZoom": 11,
+    "elevationRangeM": "390 – 450 m above MSL",
+    "populationNote": "Arid-edge Aravalli basin capital (JMC planning area)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — drought & heat priority",
+    "climateBrief": "Arid-fringe city framed by the Aravalli hills. Extreme dry summer heatwaves and long-term groundwater stress represent the dominant planning challenges, punctuated by sharp July–August cloudburst runoff into valley streets.",
+    "datasetNotice": "Illustrative demonstration dataset reflecting northwest India arid-edge seasonality. Map polygons are illustrative only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 41.9,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Strong city station reference; courtyard logger data absent",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Exposed paved corridors and southern industrial zones peak above shaded walled-city avenues.",
+        "summary": "Severe dry heat dominates May–June schedules across hospitals, transit hubs, and outdoor community spaces."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Southwest Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 198,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Illustrative southern runoff zones only",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Drainage Reference · JMC / CWC",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "High-intensity cloudbursts produce sudden flash runoff across sandy low channels.",
+        "summary": "Short-duration August rainstorms test underpasses and stormwater drains around Sanganer and central approaches."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -1.8,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative index; Bisalpur transfer feed not connected",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · PHED / Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Municipal supply depends on Bisalpur Dam transfers rather than local recharge alone.",
+        "summary": "Structural aridity keeps groundwater conservation and dry-season storage essential across all wards."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "jai-heat-core",
+        "name": "Station – MI Road Thermal Belt",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative dense central commercial and transit corridor with high daytime surface heat.",
+        "sourceNote": "Illustrative thermal polygon — sensor validation pending.",
+        "coordinates": [[26.932, 75.774], [26.932, 75.814], [26.898, 75.814], [26.898, 75.774]]
+      },
+      {
+        "id": "jai-flood-sanganer",
+        "name": "Sanganer Low-Lying Nullah Margin",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative southern drainage channel subject to episodic cloudburst runoff.",
+        "sourceNote": "Illustrative planning polygon — verify against JMC drainage GIS.",
+        "coordinates": [[26.836, 75.764], [26.836, 75.814], [26.804, 75.814], [26.804, 75.764]]
+      },
+      {
+        "id": "jai-drought-ramgarh",
+        "name": "Ramgarh Dry Catchment Zone",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative northeastern watershed experiencing multi-year dry-season stress.",
+        "sourceNote": "Illustrative indicator polygon — reservoir telemetry pending.",
+        "coordinates": [[27.042, 75.915], [27.042, 75.980], [26.988, 75.980], [26.988, 75.915]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 22.8, "baselineMaxTempC": 22.2, "rainfallMm": 7, "baselineRainfallMm": 8, "moistureIndex": -0.9, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 26.2, "baselineMaxTempC": 25.5, "rainfallMm": 10, "baselineRainfallMm": 9, "moistureIndex": -1.0, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 32.4, "baselineMaxTempC": 31.6, "rainfallMm": 5, "baselineRainfallMm": 6, "moistureIndex": -1.3, "heatAlertDays": 2 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 38.1, "baselineMaxTempC": 37.2, "rainfallMm": 6, "baselineRainfallMm": 6, "moistureIndex": -1.6, "heatAlertDays": 9 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 41.9, "baselineMaxTempC": 40.9, "rainfallMm": 16, "baselineRainfallMm": 15, "moistureIndex": -1.8, "heatAlertDays": 17 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 39.8, "baselineMaxTempC": 39.0, "rainfallMm": 62, "baselineRainfallMm": 58, "moistureIndex": -1.1, "heatAlertDays": 10 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 34.1, "baselineMaxTempC": 33.6, "rainfallMm": 198, "baselineRainfallMm": 186, "moistureIndex": 0.6, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 32.6, "baselineMaxTempC": 32.2, "rainfallMm": 192, "baselineRainfallMm": 182, "moistureIndex": 0.7, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 33.8, "baselineMaxTempC": 33.3, "rainfallMm": 78, "baselineRainfallMm": 76, "moistureIndex": -0.2, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 33.6, "baselineMaxTempC": 33.0, "rainfallMm": 12, "baselineRainfallMm": 14, "moistureIndex": -0.9, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 29.2, "baselineMaxTempC": 28.6, "rainfallMm": 4, "baselineRainfallMm": 5, "moistureIndex": -1.0, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 24.4, "baselineMaxTempC": 23.9, "rainfallMm": 4, "baselineRainfallMm": 4, "moistureIndex": -0.9, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "jai-gap-1",
+        "area": "Bisalpur reserve & borewell network",
+        "hazard": "drought",
+        "badge": "LOW CONFIDENCE",
+        "reason": "Real-time dam storage and ward tanker logs are not connected.",
+        "impact": "Cannot estimate household supply duration during dry summers.",
+        "nextStep": "Integrate PHED water-supply bulletins."
+      }
+    ]
+  },
+  {
+    "id": "guwahati",
+    "name": "Guwahati",
+    "state": "Assam",
+    "regionLabel": "India / Assam / Guwahati",
+    "center": { "lat": 26.1445, "lng": 91.7362 },
+    "defaultZoom": 12,
+    "elevationRangeM": "52 – 300 m above MSL",
+    "populationNote": "Brahmaputra valley riverine gateway (GMC boundary)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — hill-runoff GIS pending",
+    "climateBrief": "Subtropical valley city bordered by the Brahmaputra River and steep surrounding hills. Prolonged high-intensity monsoon rains drive river-margin and hill-runoff flash pooling, alongside humid summer discomfort.",
+    "datasetNotice": "Illustrative demonstration dataset reflecting northeast India valley seasonality. Map polygons are illustrative only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Warm-season peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 33.4,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Regional station normal available; valley humidity grid absent",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Persistent valley humidity elevates felt temperature during July–September breaks in rain.",
+        "summary": "Moderate dry-bulb peaks pair with high humidity across central transit hubs and unshaded school courtyards."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Southwest Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 438,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Illustrative Bharalu/river corridors only; hill-drain GIS absent",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Riverine Reference · ASDMA / CWC",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Brahmaputra river stage dictates urban drain outfall gravity flow during peak monsoon.",
+        "summary": "Sustained May–August rainfall causes recurring urban waterlogging across Paltan Bazar, Zoo Road, and riverine feeder corridors."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -0.4,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative index; municipal distribution loss data absent",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Overall rainfall is abundant, yet dry winter hillside wards still face localized supply distribution gaps.",
+        "summary": "Brief winter dryness contrasts sharply with prolonged wet-season surplus across the valley floor."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "guw-flood-bharalu",
+        "name": "Bharalu – Paltan Bazar Low Basin",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative central drainage corridor linking station approaches and commercial streets.",
+        "sourceNote": "Illustrative planning polygon — verify against ASDMA/GMC drainage GIS.",
+        "coordinates": [[26.188, 91.740], [26.188, 91.786], [26.160, 91.786], [26.160, 91.740]]
+      },
+      {
+        "id": "guw-heat-center",
+        "name": "Paltan Bazar – Commercial Valley Core",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative high-density transit hub with reduced midday airflow.",
+        "sourceNote": "Illustrative thermal polygon — sensor validation pending.",
+        "coordinates": [[26.192, 91.738], [26.192, 91.766], [26.170, 91.766], [26.170, 91.738]]
+      },
+      {
+        "id": "guw-drought-pandu",
+        "name": "Western Hillside Distribution Fringe",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative elevated fringe with seasonal piped-water pressure variation.",
+        "sourceNote": "Illustrative indicator polygon — utility telemetry pending.",
+        "coordinates": [[26.176, 91.664], [26.176, 91.702], [26.152, 91.702], [26.152, 91.664]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 23.8, "baselineMaxTempC": 23.4, "rainfallMm": 14, "baselineRainfallMm": 15, "moistureIndex": -0.3, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 26.4, "baselineMaxTempC": 25.9, "rainfallMm": 28, "baselineRainfallMm": 26, "moistureIndex": -0.2, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 30.2, "baselineMaxTempC": 29.6, "rainfallMm": 64, "baselineRainfallMm": 58, "moistureIndex": 0.1, "heatAlertDays": 0 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 31.8, "baselineMaxTempC": 31.2, "rainfallMm": 176, "baselineRainfallMm": 168, "moistureIndex": 0.8, "heatAlertDays": 0 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 31.6, "baselineMaxTempC": 31.1, "rainfallMm": 284, "baselineRainfallMm": 272, "moistureIndex": 1.3, "heatAlertDays": 0 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 32.4, "baselineMaxTempC": 31.9, "rainfallMm": 438, "baselineRainfallMm": 416, "moistureIndex": 1.8, "heatAlertDays": 1 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 32.6, "baselineMaxTempC": 32.1, "rainfallMm": 412, "baselineRainfallMm": 394, "moistureIndex": 1.8, "heatAlertDays": 2 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 33.4, "baselineMaxTempC": 32.8, "rainfallMm": 312, "baselineRainfallMm": 298, "moistureIndex": 1.4, "heatAlertDays": 3 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 32.2, "baselineMaxTempC": 31.7, "rainfallMm": 224, "baselineRainfallMm": 212, "moistureIndex": 1.1, "heatAlertDays": 1 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 30.8, "baselineMaxTempC": 30.4, "rainfallMm": 96, "baselineRainfallMm": 92, "moistureIndex": 0.4, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 27.6, "baselineMaxTempC": 27.2, "rainfallMm": 18, "baselineRainfallMm": 20, "moistureIndex": -0.1, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 24.5, "baselineMaxTempC": 24.1, "rainfallMm": 8, "baselineRainfallMm": 9, "moistureIndex": -0.4, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "guw-gap-1",
+        "area": "Hill-slope runoff & Bharalu gate heights",
+        "hazard": "flood",
+        "badge": "REQUIRES GIS VERIFICATION",
+        "reason": "High-resolution hill-drain discharge and river-stage triggers are absent from open feeds.",
+        "impact": "Flash flooding along foothill roads requires ground validation.",
+        "nextStep": "Integrate CWC river-stage feeds and local ward surveys."
+      }
+    ]
+  },
+  {
+    "id": "kochi",
+    "name": "Kochi",
+    "state": "Kerala",
+    "regionLabel": "India / Kerala / Kochi",
+    "center": { "lat": 9.9685, "lng": 76.2980 },
+    "defaultZoom": 11,
+    "elevationRangeM": "0 – 12 m above MSL",
+    "populationNote": "Coastal backwater port city (Kochi Corporation / Ernakulam)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — backwater tidal GIS pending",
+    "climateBrief": "Equatorial-tropical backwater metropolis shaped by early Southwest Monsoon onset, tidal-influenced Periyar/backwater flooding around Aluva and Vyttila, and persistent high humidity driving pre-monsoon heat discomfort.",
+    "datasetNotice": "Illustrative demonstration dataset reflecting southwest coastal seasonality. Map polygons are illustrative only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 33.9,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Coastal station reference available; humidity index grid absent",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Very high relative humidity between March and May elevates physiological heat strain despite moderate air temperature.",
+        "summary": "Warm, humid pre-monsoon afternoons challenge outdoor transit hubs and poorly ventilated classrooms."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Southwest Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 642,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Illustrative Periyar/backwater margins only",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Basin Reference · KSDMA / CWC",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Upstream dam releases combined with high tides govern inundation depth along Aluva and backwater links.",
+        "summary": "Intense June–July monsoon rainfall concentrates along canal networks intersecting Vyttila and northern river corridors."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -0.8,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative index; salinity-intrusion logs not connected",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Dry-season potable supply challenges often stem from tidal salinity intrusion rather than total rainfall volume.",
+        "summary": "Brief February–April dry spells place seasonal monitoring focus on freshwater intake reliability."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "koc-flood-vyttila",
+        "name": "Vyttila – Backwater Canal Basin",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative low-elevation backwater transit margin vulnerable to tidal backflow and heavy rains.",
+        "sourceNote": "Illustrative planning polygon — verify against KSDMA flood atlas.",
+        "coordinates": [[9.982, 76.302], [9.982, 76.338], [9.952, 76.338], [9.952, 76.302]]
+      },
+      {
+        "id": "koc-flood-aluva",
+        "name": "Aluva Periyar Riverbank Margin",
+        "hazard": "flood",
+        "classification": "Low-Lying Drainage Basin",
+        "description": "Illustrative northern riverbank zone sensitive to peak monsoon reservoir releases.",
+        "sourceNote": "Illustrative planning polygon — verify against CWC/KSDMA lines.",
+        "coordinates": [[10.122, 76.332], [10.122, 76.372], [10.094, 76.372], [10.094, 76.332]]
+      },
+      {
+        "id": "koc-heat-ekm",
+        "name": "Ernakulam Central Transit Core",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative dense commercial and station footprint with high midday humidity stress.",
+        "sourceNote": "Illustrative thermal polygon — sensor validation pending.",
+        "coordinates": [[9.984, 76.272], [9.984, 76.300], [9.958, 76.300], [9.958, 76.272]]
+      },
+      {
+        "id": "koc-drought-aluva",
+        "name": "Aluva Freshwater Intake Buffer",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative dry-season river flow and salinity-monitoring sensitivity zone.",
+        "sourceNote": "Illustrative indicator polygon — live KWA logs absent.",
+        "coordinates": [[10.120, 76.336], [10.120, 76.368], [10.096, 76.368], [10.096, 76.336]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 32.1, "baselineMaxTempC": 31.7, "rainfallMm": 24, "baselineRainfallMm": 22, "moistureIndex": -0.5, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 32.8, "baselineMaxTempC": 32.3, "rainfallMm": 28, "baselineRainfallMm": 26, "moistureIndex": -0.7, "heatAlertDays": 1 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 33.9, "baselineMaxTempC": 33.2, "rainfallMm": 42, "baselineRainfallMm": 38, "moistureIndex": -0.8, "heatAlertDays": 3 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 33.6, "baselineMaxTempC": 33.1, "rainfallMm": 124, "baselineRainfallMm": 116, "moistureIndex": -0.2, "heatAlertDays": 3 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 32.4, "baselineMaxTempC": 32.0, "rainfallMm": 312, "baselineRainfallMm": 298, "moistureIndex": 0.9, "heatAlertDays": 0 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 29.8, "baselineMaxTempC": 29.5, "rainfallMm": 642, "baselineRainfallMm": 618, "moistureIndex": 1.9, "heatAlertDays": 0 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 29.1, "baselineMaxTempC": 28.9, "rainfallMm": 584, "baselineRainfallMm": 562, "moistureIndex": 1.8, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 29.4, "baselineMaxTempC": 29.2, "rainfallMm": 368, "baselineRainfallMm": 352, "moistureIndex": 1.4, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 30.2, "baselineMaxTempC": 29.9, "rainfallMm": 284, "baselineRainfallMm": 270, "moistureIndex": 1.1, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 30.8, "baselineMaxTempC": 30.5, "rainfallMm": 326, "baselineRainfallMm": 310, "moistureIndex": 1.3, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 31.4, "baselineMaxTempC": 31.0, "rainfallMm": 162, "baselineRainfallMm": 154, "moistureIndex": 0.6, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 31.8, "baselineMaxTempC": 31.4, "rainfallMm": 42, "baselineRainfallMm": 44, "moistureIndex": -0.2, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "koc-gap-1",
+        "area": "Backwater tidal-salinity monitoring",
+        "hazard": "drought",
+        "badge": "LOW CONFIDENCE",
+        "reason": "Salinity-barrier gate telemetry along the Periyar is not integrated.",
+        "impact": "Dry-season intake risk cannot be inferred from rainfall alone.",
+        "nextStep": "Connect Kerala Water Authority intake quality logs."
+      }
+    ]
+  },
+  {
+    "id": "lucknow",
+    "name": "Lucknow",
+    "state": "Uttar Pradesh",
+    "regionLabel": "India / Uttar Pradesh / Lucknow",
+    "center": { "lat": 26.8467, "lng": 80.9462 },
+    "defaultZoom": 11,
+    "elevationRangeM": "115 – 130 m above MSL",
+    "populationNote": "Indo-Gangetic plain capital along the Gomti River (LMC)",
+    "referencePeriod": "1991–2020 baseline · 2019–2024 sample series",
+    "lastUpdated": "2026-10-14",
+    "overallCoverageStatus": "Illustrative reference — ward GIS pending",
+    "climateBrief": "Subtropical Gangetic plains city experiencing intense dry heatwaves in May–June, concentrated July–September monsoon rainfall along Gomti river-margin drains, and rising groundwater demand across eastern suburban expansion corridors.",
+    "datasetNotice": "Illustrative demonstration dataset reflecting Indo-Gangetic plain seasonality. Map polygons are illustrative only.",
+    "hazards": {
+      "heat": {
+        "hazard": "heat",
+        "label": "Heat",
+        "headlineIndicator": "Pre-monsoon peak mean max",
+        "indicatorUnit": "°C",
+        "indicatorValue": 41.5,
+        "dataClass": "Illustrative Data",
+        "confidence": "HIGH CONFIDENCE",
+        "coverageStatus": "Amausi/city station reference available; micro-scale shade absent",
+        "gisVerification": "LIMITED COVERAGE",
+        "sourceName": "IMD Regional Climatological Normal (structure) · Illustrative Demo",
+        "sourceUrl": "https://mausam.imd.gov.in/",
+        "referencePeriod": "1991–2020 reference · 2024 demo cycle",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Dense older neighbourhoods experience sustained evening thermal discomfort.",
+        "summary": "Severe dry heat defines April–June operations across transit stations, hospitals, and municipal schools."
+      },
+      "flood": {
+        "hazard": "flood",
+        "label": "Flood",
+        "headlineIndicator": "Peak Southwest Monsoon month",
+        "indicatorUnit": "mm",
+        "indicatorValue": 274,
+        "dataClass": "Illustrative Data",
+        "confidence": "LIMITED COVERAGE",
+        "coverageStatus": "Illustrative Gomti river-margin corridors only",
+        "gisVerification": "REQUIRES GIS VERIFICATION",
+        "sourceName": "Illustrative Basin Reference · LMC / CWC",
+        "sourceUrl": "https://cwc.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "High Gomti river stages restrict gravity stormwater outfalls during peak August rain.",
+        "summary": "Monsoon bursts create pooling along central low bridges, station underpasses, and eastern expansion drains."
+      },
+      "drought": {
+        "hazard": "drought",
+        "label": "Drought",
+        "headlineIndicator": "Dry-season moisture balance",
+        "indicatorUnit": "index",
+        "indicatorValue": -1.3,
+        "dataClass": "Illustrative Data",
+        "confidence": "LOW CONFIDENCE",
+        "coverageStatus": "Illustrative index; borewell telemetry not linked",
+        "gisVerification": "ILLUSTRATIVE DATA",
+        "sourceName": "Demonstration Moisture Index · Jal Shakti Reference",
+        "sourceUrl": "https://jalshakti-dowr.gov.in/",
+        "referencePeriod": "2019–2024 demonstration window",
+        "lastUpdated": "2026-10-14",
+        "uncertaintyNote": "Water distribution combines canal intakes and deep tube wells not represented by rain indices.",
+        "summary": "Spring dry months elevate pressure on outer eastern water storage and school drinking-water systems."
+      }
+    },
+    "referenceZones": [
+      {
+        "id": "lko-heat-core",
+        "name": "Charbagh – Chowk Thermal Core",
+        "hazard": "heat",
+        "classification": "Urban Heat Corridor",
+        "description": "Illustrative dense central rail and old-city corridor with high daytime heat load.",
+        "sourceNote": "Illustrative thermal polygon — sensor validation pending.",
+        "coordinates": [[26.876, 80.902], [26.876, 80.936], [26.824, 80.936], [26.824, 80.902]]
+      },
+      {
+        "id": "lko-flood-gomti",
+        "name": "Gomti Central River Margin",
+        "hazard": "flood",
+        "classification": "Illustrative Reference Zone",
+        "description": "Illustrative low riverfront drainage belt intersecting major bridge corridors.",
+        "sourceNote": "Illustrative planning polygon — verify against LMC/CWC surveys.",
+        "coordinates": [[26.868, 80.935], [26.868, 80.995], [26.842, 80.995], [26.842, 80.935]]
+      },
+      {
+        "id": "lko-drought-chinhat",
+        "name": "Chinhat Fringe Groundwater Zone",
+        "hazard": "drought",
+        "classification": "Surface Water Deficit Area",
+        "description": "Illustrative eastern urban-fringe zone reliant on seasonal recharge and tube wells.",
+        "sourceNote": "Illustrative indicator polygon — piezometer data pending.",
+        "coordinates": [[26.900, 81.020], [26.900, 81.072], [26.858, 81.072], [26.858, 81.020]]
+      }
+    ],
+    "monthlySeries": [
+      { "month": "Jan", "season": "Winter", "avgMaxTempC": 22.4, "baselineMaxTempC": 21.9, "rainfallMm": 18, "baselineRainfallMm": 20, "moistureIndex": -0.3, "heatAlertDays": 0 },
+      { "month": "Feb", "season": "Winter", "avgMaxTempC": 26.2, "baselineMaxTempC": 25.5, "rainfallMm": 16, "baselineRainfallMm": 15, "moistureIndex": -0.4, "heatAlertDays": 0 },
+      { "month": "Mar", "season": "Summer", "avgMaxTempC": 32.6, "baselineMaxTempC": 31.8, "rainfallMm": 10, "baselineRainfallMm": 11, "moistureIndex": -0.8, "heatAlertDays": 2 },
+      { "month": "Apr", "season": "Summer", "avgMaxTempC": 38.4, "baselineMaxTempC": 37.5, "rainfallMm": 8, "baselineRainfallMm": 9, "moistureIndex": -1.1, "heatAlertDays": 9 },
+      { "month": "May", "season": "Summer", "avgMaxTempC": 41.5, "baselineMaxTempC": 40.4, "rainfallMm": 24, "baselineRainfallMm": 22, "moistureIndex": -1.3, "heatAlertDays": 15 },
+      { "month": "Jun", "season": "Monsoon", "avgMaxTempC": 38.8, "baselineMaxTempC": 38.0, "rainfallMm": 118, "baselineRainfallMm": 112, "moistureIndex": -0.3, "heatAlertDays": 7 },
+      { "month": "Jul", "season": "Monsoon", "avgMaxTempC": 33.8, "baselineMaxTempC": 33.3, "rainfallMm": 274, "baselineRainfallMm": 258, "moistureIndex": 1.2, "heatAlertDays": 0 },
+      { "month": "Aug", "season": "Monsoon", "avgMaxTempC": 32.9, "baselineMaxTempC": 32.4, "rainfallMm": 256, "baselineRainfallMm": 242, "moistureIndex": 1.2, "heatAlertDays": 0 },
+      { "month": "Sep", "season": "Monsoon", "avgMaxTempC": 33.2, "baselineMaxTempC": 32.8, "rainfallMm": 172, "baselineRainfallMm": 164, "moistureIndex": 0.7, "heatAlertDays": 0 },
+      { "month": "Oct", "season": "Post-Monsoon", "avgMaxTempC": 32.6, "baselineMaxTempC": 32.1, "rainfallMm": 34, "baselineRainfallMm": 36, "moistureIndex": -0.2, "heatAlertDays": 0 },
+      { "month": "Nov", "season": "Post-Monsoon", "avgMaxTempC": 28.4, "baselineMaxTempC": 27.9, "rainfallMm": 6, "baselineRainfallMm": 7, "moistureIndex": -0.5, "heatAlertDays": 0 },
+      { "month": "Dec", "season": "Winter", "avgMaxTempC": 23.6, "baselineMaxTempC": 23.1, "rainfallMm": 10, "baselineRainfallMm": 10, "moistureIndex": -0.4, "heatAlertDays": 0 }
+    ],
+    "dataGaps": [
+      {
+        "id": "lko-gap-1",
+        "area": "Stormwater drain & Gomti stage link",
+        "hazard": "flood",
+        "badge": "REQUIRES GIS VERIFICATION",
+        "reason": "Secondary drain invert data is not published in open GIS format.",
+        "impact": "Cannot pinpoint exact street pooling depth.",
+        "nextStep": "Integrate LMC drainage surveys and CWC stage alerts."
+      }
+    ]
+  }
+]

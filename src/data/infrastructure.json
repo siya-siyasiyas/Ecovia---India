@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "vsk-kgh",
+    "districtId": "visakhapatnam",
+    "name": "King George Hospital (KGH)",
+    "type": "hospital",
+    "wardOrArea": "Maharanipeta",
+    "coordinates": { "lat": 17.7066, "lng": 83.3060 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Primary tertiary referral hospital serving coastal Andhra Pradesh districts.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Campus sits near the coastal breeze margin, outside the core inland urban heat polygon.", "routeExposure": "potential", "routeNote": "Westbound ambulance feeder corridor approaches the central Asilmetta heat corridor during peak afternoon hours.", "recommendedAction": "Review shaded outpatient waiting areas, ambulance AC readiness, and backup drinking-water points along the Jagadamba approach.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "The main hospital blocks sit on higher ground outside the illustrative Down-Road stormwater collector zone.", "routeExposure": "exposed", "routeNote": "The facility is outside the selected reference hazard area, but its primary feeder corridor (KGH Down Rd – Jagadamba Junction) intersects a potentially flood-exposed basin.", "recommendedAction": "Pre-identify alternate uphill ambulance detours, inspect storm grates at the KGH Down Rd junction, and verify emergency generator fuel access before heavy rain advisories.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Located on the core municipal bulk-supply ring outside the fringe surface-deficit zones.", "routeExposure": "outside", "routeNote": "Associated feeder corridor does not cross an illustrative drought deficit zone.", "recommendedAction": "Maintain routine water-reserve inspection logs and cross-check bulk municipal tanker contingency agreements.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "vsk-cor-kgh",
+      "name": "KGH Down Rd – Jagadamba – Station Feeder",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[17.7066, 83.3060], [17.7102, 83.3015], [17.7165, 83.2965], [17.7216, 83.2896]],
+      "exposedHazards": ["flood", "heat"],
+      "note": "Illustrative road alignment representing primary ambulance and transit linkage to central Visakhapatnam.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "vsk-rly",
+    "districtId": "visakhapatnam",
+    "name": "Visakhapatnam Railway Station",
+    "type": "transit",
+    "wardOrArea": "Gnanapuram / Dondaparthy",
+    "coordinates": { "lat": 17.7216, "lng": 83.2896 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major regional rail interchange linking passenger and emergency supply movements.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Site intersects the illustrative Asilmetta – Station urban canopy deficit zone.", "routeExposure": "exposed", "routeNote": "Main approach road runs across unshaded asphalt within the same heat corridor.", "recommendedAction": "Audit platform drinking-water kiosks, shaded passenger holding zones, and public heat-advisory signage.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Station approach lies inside the illustrative Gnanapuram – Kancherapalem low-lying stormwater basin.", "routeExposure": "exposed", "routeNote": "Both Gnanapuram and Dondaparthy feeder approaches traverse the reference drainage zone.", "recommendedAction": "Coordinate pre-monsoon desilting of underpass culverts and publish alternate high-ground pickup staging areas.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative dry-season catchment deficit zones.", "routeExposure": "outside", "routeNote": "Primary road link does not traverse a mapped surface-deficit zone.", "recommendedAction": "Monitor passenger-volume water demand and verify greywater recycling compliance.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "vsk-cor-rly",
+      "name": "Gnanapuram – Kancherapalem Approach",
+      "roadType": "Transit feeder corridor",
+      "coordinates": [[17.7216, 83.2896], [17.7235, 83.2795], [17.7265, 83.2680]],
+      "exposedHazards": ["flood", "heat"],
+      "note": "Connects western residential wards and PHC sites to the central rail hub.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "vsk-gvmc",
+    "districtId": "visakhapatnam",
+    "name": "GVMC Central Office (Tenneti Bhavan)",
+    "type": "civic",
+    "wardOrArea": "Asilmetta",
+    "coordinates": { "lat": 17.7248, "lng": 83.3075 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Municipal headquarters coordinating urban drainage, water supply, and emergency response.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Located within the illustrative central urban canopy deficit corridor.", "routeExposure": "exposed", "routeNote": "Asilmetta junction feeder crosses high-density asphalt and commercial frontage.", "recommendedAction": "Prioritise cool-roof retrofits, shaded citizen queue shelters, and heat-action coordination protocols.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Main administrative block sits outside both illustrative low-lying flood zones.", "routeExposure": "potential", "routeNote": "Southwestern corridor toward the station brushes the boundary of the Down-Road stormwater collector zone.", "recommendedAction": "Verify field dispatch vehicle staging outside low-lying junction segments during high-intensity rainfall warnings.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative surface-deficit zones.", "routeExposure": "outside", "routeNote": "No corridor intersection with illustrative drought polygons.", "recommendedAction": "Review district-wide tanker allocation dashboards and municipal conservation advisories.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "vsk-cor-gvmc",
+      "name": "Asilmetta – RTC Complex Spine",
+      "roadType": "Civic arterial road",
+      "coordinates": [[17.7248, 83.3075], [17.7232, 83.3010], [17.7216, 83.2935]],
+      "exposedHazards": ["heat"],
+      "note": "Primary civic and public-transit arterial spine.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "vsk-au",
+    "districtId": "visakhapatnam",
+    "name": "Andhra University Main Campus",
+    "type": "school",
+    "wardOrArea": "Waltair Uplands",
+    "coordinates": { "lat": 17.7294, "lng": 83.3198 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major public university campus with high daytime student population and dense tree cover.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Elevated coastal ridge and campus tree canopy keep it outside the illustrative core heat polygon.", "routeExposure": "potential", "routeNote": "Western commuter feeder road touches the eastern margin of the Asilmetta heat corridor.", "recommendedAction": "Check drinking-water stations near open examination halls and adjust afternoon field sports schedules during advisories.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Upland topography sits outside illustrative stormwater basins.", "routeExposure": "outside", "routeNote": "Primary eastern and ridge corridors avoid mapped low-lying collector zones.", "recommendedAction": "Keep perimeter leaf-litter drains clear prior to monsoon onset to limit hillside runoff.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative dry-season deficit polygons.", "routeExposure": "outside", "routeNote": "Feeder corridor clear of mapped deficit zones.", "recommendedAction": "Maintain rainwater-harvesting recharge pits and hostel water-efficiency signage.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "vsk-cor-au",
+      "name": "Waltair Uplands – Siripuram Link",
+      "roadType": "Campus commuter road",
+      "coordinates": [[17.7294, 83.3198], [17.7245, 83.3155], [17.7248, 83.3075]],
+      "exposedHazards": ["heat"],
+      "note": "Connects campus gates with Siripuram and Asilmetta transit routes.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "vsk-kphc",
+    "districtId": "visakhapatnam",
+    "name": "Kancherapalem Primary Health Centre",
+    "type": "hospital",
+    "wardOrArea": "Kancherapalem",
+    "coordinates": { "lat": 17.7265, "lng": 83.2680 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Neighbourhood outpatient clinic supporting maternal care and routine vaccinations.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside the illustrative central and industrial heat polygons, though local unshaded street heat remains unmeasured.", "routeExposure": "outside", "routeNote": "Feeder route stays west of the central canopy deficit zone.", "recommendedAction": "Verify cold-chain refrigerator backup power and stock oral rehydration supplies before May.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "potential", "directNote": "Sits on the western fringe of the illustrative Gnanapuram – Kancherapalem low-lying basin.", "routeExposure": "exposed", "routeNote": "The primary eastward referral corridor to central hospitals traverses the illustrative stormwater basin.", "recommendedAction": "Inspect clinic threshold elevation, confirm elevated storage for vaccines, and test alternate uphill referral transport.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative dry-season catchment deficit zones.", "routeExposure": "outside", "routeNote": "Corridor does not cross a mapped drought reference zone.", "recommendedAction": "Check overhead storage tank cleanliness and backup municipal supply schedule.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "vsk-cor-kphc",
+      "name": "Kancherapalem – NH16 Referral Link",
+      "roadType": "Local connector road",
+      "coordinates": [[17.7265, 83.2680], [17.7295, 83.2740], [17.7280, 83.2855]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative feeder segment connecting western neighbourhoods across the drainage basin.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "vsk-gajuwaka",
+    "districtId": "visakhapatnam",
+    "name": "Gajuwaka Community Cyclone Shelter",
+    "type": "shelter",
+    "wardOrArea": "Gajuwaka",
+    "coordinates": { "lat": 17.6905, "lng": 83.2125 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Multipurpose civic hall designated in planning templates for storm shelter and heat-relief staging.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Located inside the illustrative Gajuwaka industrial valley heat pocket with high daytime temperatures.", "routeExposure": "exposed", "routeNote": "Primary arterial approach traverses exposed industrial highway pavement.", "recommendedAction": "Inspect ceiling fans, backup cooling power, and potable water capacity before designating as a daytime cooling shelter.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside illustrative central stormwater basins; local plot drainage requires ground survey.", "routeExposure": "outside", "routeNote": "Illustrative local access link does not cross a mapped basin.", "recommendedAction": "Verify road-side storm drains independently since Gajuwaka micro-drainage GIS is unavailable.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside mapped catchment deficit polygons.", "routeExposure": "outside", "routeNote": "Approach corridor clear of mapped deficit zones.", "recommendedAction": "Confirm reserve drinking-water storage volume needed to support emergency occupancy.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "vsk-cor-gajuwaka",
+      "name": "Old Gajuwaka – NH16 Feeder",
+      "roadType": "Industrial arterial link",
+      "coordinates": [[17.6905, 83.2125], [17.6980, 83.2185], [17.7055, 83.2260]],
+      "exposedHazards": ["heat"],
+      "note": "Illustrative arterial segment exposed to high afternoon radiant heat.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "vsk-mvp-water",
+    "districtId": "visakhapatnam",
+    "name": "MVP Colony Sector 6 Water Reservoir",
+    "type": "water",
+    "wardOrArea": "MVP Colony",
+    "coordinates": { "lat": 17.7422, "lng": 83.3364 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Neighbourhood elevated storage and distribution node (illustrative planning site).",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Coastal exposure and residential vegetation moderate ambient peaks.", "routeExposure": "outside", "routeNote": "Feeder corridor clear of mapped heat corridors.", "recommendedAction": "Inspect exposed chlorine dosing lines and tank cover integrity ahead of summer.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Elevated residential terrain outside illustrative flood zones.", "routeExposure": "outside", "routeNote": "Distribution road link clear of illustrative drainage basins.", "recommendedAction": "Confirm sump pump seals and water-quality sampling schedule during heavy rain.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside Mudasarlova and Pendurthi illustrative deficit polygons.", "routeExposure": "potential", "routeNote": "Northern tanker replenishment link runs toward the Mudasarlova fringe catchment reference zone.", "recommendedAction": "Track supply-pressure logs and review contingency tanker routing during dry spells.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "vsk-cor-mvp",
+      "name": "MVP – Mudasarlova Supply Line Corridor",
+      "roadType": "Water utility access road",
+      "coordinates": [[17.7422, 83.3364], [17.7520, 83.3240], [17.7625, 83.3105]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative tanker and maintenance route connecting coastal storage toward Mudasarlova.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "vsk-pendurthi-school",
+    "districtId": "visakhapatnam",
+    "name": "Zilla Parishad High School, Pendurthi",
+    "type": "school",
+    "wardOrArea": "Pendurthi",
+    "coordinates": { "lat": 17.8012, "lng": 83.2045 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Peri-urban government secondary school serving surrounding hillside and valley habitations.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central mapped polygons, though inland ambient temperatures exceed coastal averages.", "routeExposure": "outside", "routeNote": "No overlap with illustrative urban heat corridor polygons.", "recommendedAction": "Assess classroom cross-ventilation, shaded assembly space, and drinking-water pot availability during March–May exams.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside core city illustrative drainage basins; site-level stream survey required.", "routeExposure": "outside", "routeNote": "Local road alignment requires GIS verification near seasonal hill streams.", "recommendedAction": "Request local ward verification for monsoon culvert crossings used by school buses.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Located inside the illustrative Pendurthi uplands groundwater sensitivity zone.", "routeExposure": "exposed", "routeNote": "Water-tanker feeder corridor operates entirely within the illustrative dry-season deficit zone.", "recommendedAction": "Verify rooftop rainwater harvesting filters, inspect underground sump capacity, and maintain backup drinking-water supply plans.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "vsk-cor-pendurthi",
+      "name": "Pendurthi – Kothavalasa Feeder Road",
+      "roadType": "Peri-urban school & tanker route",
+      "coordinates": [[17.8012, 83.2045], [17.7940, 83.2145], [17.7865, 83.2240]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative supply and student commute route in peri-urban uplands.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "chn-rgggh",
+    "districtId": "chennai",
+    "name": "Rajiv Gandhi Govt General Hospital",
+    "type": "hospital",
+    "wardOrArea": "Park Town",
+    "coordinates": { "lat": 13.0815, "lng": 80.2775 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major state tertiary medical centre adjacent to Chennai Central rail hub.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Inside the illustrative Central – Park Town urban heat core.", "routeExposure": "exposed", "routeNote": "Poonamallee High Rd feeder corridor traverses high-density paved surface.", "recommendedAction": "Ensure shaded patient waiting spaces and reliable chilled drinking water during May–June peaks.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Main hospital complex sits north of the illustrative Adyar floodplain zone.", "routeExposure": "outside", "routeNote": "Primary immediate approaches avoid south Chennai wetland basins.", "recommendedAction": "Inspect Cooum-side storm drainage valves and basement electrical protections.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative western catchment deficit zone.", "routeExposure": "outside", "routeNote": "No overlap with mapped drought polygons.", "recommendedAction": "Audit greywater reuse and storage tank telemetry logs.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "chn-cor-rgggh",
+      "name": "Park Town – Poonamallee High Rd",
+      "roadType": "Hospital arterial corridor",
+      "coordinates": [[13.0815, 80.2775], [13.0818, 80.2680], [13.0770, 80.2580]],
+      "exposedHazards": ["heat"],
+      "note": "Primary emergency and rail interchange approach.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "chn-saidapet",
+    "districtId": "chennai",
+    "name": "Saidapet Model Higher Secondary School",
+    "type": "school",
+    "wardOrArea": "Saidapet",
+    "coordinates": { "lat": 13.0258, "lng": 80.2248 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Public school serving dense residential wards near the Adyar corridor.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside the northern illustrative urban heat core polygon.", "routeExposure": "outside", "routeNote": "Local road link outside mapped heat core.", "recommendedAction": "Maintain afternoon hydration breaks and shaded courtyard seating.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Site sits slightly north of the core illustrative river channel polygon.", "routeExposure": "exposed", "routeNote": "The facility is outside the selected reference hazard area, but its southern feeder corridor crosses the illustrative Adyar – Saidapet floodplain.", "recommendedAction": "Define early-dismissal protocols triggered by official river-release advisories and verify alternate northern pickup routes.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative drought polygon.", "routeExposure": "outside", "routeNote": "No mapped deficit corridor overlap.", "recommendedAction": "Inspect rooftop rainwater-harvesting recharge structures prior to October.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "chn-cor-saidapet",
+      "name": "Anna Salai – Maraimalai Adigal Bridge",
+      "roadType": "River-crossing feeder corridor",
+      "coordinates": [[13.0258, 80.2248], [13.0195, 80.2238], [13.0118, 80.2215]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative corridor spanning the Adyar channel crossing.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "chn-velachery",
+    "districtId": "chennai",
+    "name": "Velachery Relief & Community Hall",
+    "type": "shelter",
+    "wardOrArea": "Velachery",
+    "coordinates": { "lat": 12.9788, "lng": 80.2206 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Community staging hall referenced for monsoon relief planning (illustrative).",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside illustrative northern heat core.", "routeExposure": "outside", "routeNote": "Feeder clear of mapped heat polygons.", "recommendedAction": "Inspect ventilation capacity and backup water containers for summer use.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Inside the illustrative Velachery – Pallikaranai low-elevation basin.", "routeExposure": "exposed", "routeNote": "Both northern and southern approaches traverse the illustrative wetland margin.", "recommendedAction": "Confirm raised plinth storage height, backup dewatering pump availability, and boat-staging liaison.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative western catchment zone.", "routeExposure": "outside", "routeNote": "Clear of mapped drought zones.", "recommendedAction": "Check municipal drinking-water storage volume standards.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "chn-cor-velachery",
+      "name": "Velachery Bypass – Vijayanagar Link",
+      "roadType": "Relief staging corridor",
+      "coordinates": [[12.9788, 80.2206], [12.9845, 80.2190], [12.9905, 80.2160]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative feeder route vulnerable to slow sheet-flow drainage.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "chn-chembarambakkam",
+    "districtId": "chennai",
+    "name": "Chembarambakkam Intake Reference Node",
+    "type": "water",
+    "wardOrArea": "Poonamallee Fringe",
+    "coordinates": { "lat": 13.0125, "lng": 80.0608 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Illustrative metropolitan surface-water intake reference marker.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central mapped urban heat core.", "routeExposure": "outside", "routeNote": "No overlap with mapped heat zones.", "recommendedAction": "Maintain evaporative loss monitoring records.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside mapped downstream urban flood polygons.", "routeExposure": "outside", "routeNote": "Approach stays on western reservoir road.", "recommendedAction": "Cross-check official surplus-discharge bulletins during Northeast Monsoon.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside the illustrative Chembarambakkam catchment sensitivity zone.", "routeExposure": "exposed", "routeNote": "Supply monitoring access corridor sits within the same reference zone.", "recommendedAction": "Connect official live reservoir volume bulletins before issuing supply-conservation plans.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "chn-cor-chem",
+      "name": "Outer Ring – Intake Access Road",
+      "roadType": "Utility maintenance road",
+      "coordinates": [[13.0125, 80.0608], [13.0160, 80.0725], [13.0205, 80.0840]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative access corridor for bulk-water inspection.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "ngp-gmch",
+    "districtId": "nagpur",
+    "name": "GMCH Nagpur (Medical College Hospital)",
+    "type": "hospital",
+    "wardOrArea": "Ajni / Medical Square",
+    "coordinates": { "lat": 21.1243, "lng": 79.0975 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major government tertiary teaching hospital serving Vidarbha region.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Located just south of the illustrative Sitabuldi commercial heat polygon.", "routeExposure": "exposed", "routeNote": "The facility is outside the selected reference hazard area, but its northern referral feeder corridor enters the illustrative Sitabuldi thermal belt.", "recommendedAction": "Audit heat-stroke ward readiness, shaded ambulance arrival bays, and drinking-water access for patient attendants.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside illustrative Ambazari outflow flood corridor.", "routeExposure": "outside", "routeNote": "Southern/eastern arterial approaches remain outside mapped nullah zones.", "recommendedAction": "Confirm campus courtyard storm-drain maintenance before July rains.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative Hingna water-stress margin.", "routeExposure": "outside", "routeNote": "No overlap with mapped drought polygon.", "recommendedAction": "Verify emergency water storage reserves for peak May patient load.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "ngp-cor-gmch",
+      "name": "Medical Sq – Sitabuldi Referral Link",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[21.1243, 79.0975], [21.1350, 79.0935], [21.1445, 79.0865]],
+      "exposedHazards": ["heat"],
+      "note": "Primary north-south emergency corridor entering central heat belt.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "ngp-sitabuldi-school",
+    "districtId": "nagpur",
+    "name": "Sitabuldi Municipal Secondary School",
+    "type": "school",
+    "wardOrArea": "Sitabuldi",
+    "coordinates": { "lat": 21.1438, "lng": 79.0815 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Central municipal secondary school with paved assembly yard (illustrative).",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Inside the illustrative Sitabuldi – Cotton Market thermal belt.", "routeExposure": "exposed", "routeNote": "Student pedestrian feeder routes traverse exposed commercial streets.", "recommendedAction": "Shift morning assembly indoors, verify working water coolers, and check roof heat-reduction coatings.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside illustrative Ambazari outflow polygon.", "routeExposure": "outside", "routeNote": "Approach clear of mapped western outflow zone.", "recommendedAction": "Clear roof rain-pipes prior to July monsoon.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative Hingna deficit zone.", "routeExposure": "outside", "routeNote": "No mapped deficit corridor overlap.", "recommendedAction": "Check overhead tank maintenance and drinking-water testing schedule.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "ngp-cor-school",
+      "name": "Variety Square – Sitabuldi Walk Link",
+      "roadType": "School commuter corridor",
+      "coordinates": [[21.1438, 79.0815], [21.1475, 79.0845], [21.1520, 79.0886]],
+      "exposedHazards": ["heat"],
+      "note": "Illustrative commuter path between school and central transit stop.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "ngp-ambazari",
+    "districtId": "nagpur",
+    "name": "Ambazari Water Works",
+    "type": "water",
+    "wardOrArea": "Ambazari",
+    "coordinates": { "lat": 21.1282, "lng": 79.0352 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Historic western urban lake and utility reference point.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Adjacent water body and park canopy keep site outside central heat belt.", "routeExposure": "outside", "routeNote": "Western approach outside central heat belt.", "recommendedAction": "Monitor algae growth and treatment-plant cooling loads during hot spells.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Located inside the illustrative Ambazari outflow – Nag corridor polygon.", "routeExposure": "exposed", "routeNote": "Downstream bridge access corridor traverses the same illustrative outflow zone.", "recommendedAction": "Inspect spillway monitoring protocols and verify alternate high-ground maintenance access.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative Hingna water-stress margin.", "routeExposure": "outside", "routeNote": "No overlap with mapped drought polygon.", "recommendedAction": "Track seasonal water level logs alongside upstream inflows.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "ngp-cor-ambazari",
+      "name": "Ambazari Overflow – North Bridge Link",
+      "roadType": "Outflow arterial bridge",
+      "coordinates": [[21.1282, 79.0352], [21.1325, 79.0480], [21.1340, 79.0620]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative corridor along the lake outflow drainage axis.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "ngp-hingna",
+    "districtId": "nagpur",
+    "name": "Hingna Community Health Centre",
+    "type": "hospital",
+    "wardOrArea": "Hingna",
+    "coordinates": { "lat": 21.0912, "lng": 78.9690 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Peri-urban health centre supporting industrial and rural communities.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central city heat polygon; regional summer extremes still apply.", "routeExposure": "outside", "routeNote": "Local road outside mapped urban heat belt.", "recommendedAction": "Stock ORS packets and verify shaded waiting veranda ventilation.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside mapped urban nullah polygon.", "routeExposure": "outside", "routeNote": "Clear of mapped outflow polygon.", "recommendedAction": "Inspect local road culverts independently during heavy monsoon advisories.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside the illustrative Hingna fringe water-stress belt.", "routeExposure": "exposed", "routeNote": "Supply tanker approach crosses the same illustrative deficit area.", "recommendedAction": "Maintain reserve potable water storage and confirm scheduled municipal tanker backup.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "ngp-cor-hingna",
+      "name": "Hingna MIDC – CHC Supply Link",
+      "roadType": "Peri-urban feeder road",
+      "coordinates": [[21.0912, 78.9690], [21.0965, 78.9800], [21.1020, 78.9910]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative water-tanker and ambulance connector.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "del-aiims",
+    "districtId": "delhi",
+    "name": "AIIMS New Delhi",
+    "type": "hospital",
+    "wardOrArea": "Ansari Nagar",
+    "coordinates": { "lat": 28.5672, "lng": 77.2100 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "National tertiary referral hospital serving Delhi NCR and northern states.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "South Delhi campus sits slightly south of the central Paharganj–ITO thermal polygon.", "routeExposure": "exposed", "routeNote": "Northern referral corridor enters the central urban heat belt during peak summer afternoons.", "recommendedAction": "Audit shaded outpatient waiting queues and emergency heat-stroke ward readiness.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside the illustrative Yamuna floodplain margin.", "routeExposure": "outside", "routeNote": "Immediate southern arterial ring sits clear of mapped river zones.", "recommendedAction": "Keep perimeter basement ramps and storm grates clear before July rains.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside Najafgarh aquifer stress margin.", "routeExposure": "outside", "routeNote": "Core bulk supply line clear of illustrative western deficit zone.", "recommendedAction": "Verify emergency backup water storage reserves.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "del-cor-aiims",
+      "name": "Aurobindo Marg – Central Referral Link",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[28.5672, 77.2100], [28.5980, 77.2130], [28.6280, 77.2170]],
+      "exposedHazards": ["heat"],
+      "note": "Primary north-south emergency referral axis.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "del-ndls",
+    "districtId": "delhi",
+    "name": "New Delhi Railway Station",
+    "type": "transit",
+    "wardOrArea": "Paharganj / Ajmeri Gate",
+    "coordinates": { "lat": 28.6429, "lng": 77.2191 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major national rail interchange with high daily commuter throughput.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Inside the illustrative Paharganj–ITO urban heat belt.", "routeExposure": "exposed", "routeNote": "Ajmeri Gate and Paharganj approach lanes are heavily paved with minimal midday shade.", "recommendedAction": "Inspect platform drinking-water kiosks, misting zones, and heat advisories.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Station platforms sit west of the Yamuna margin polygon.", "routeExposure": "exposed", "routeNote": "Eastern feeder corridor toward ITO intersects the illustrative Yamuna floodplain margin.", "recommendedAction": "Check underpass sump pumps and alternate high-ground dispersal exits.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative Najafgarh deficit zone.", "routeExposure": "outside", "routeNote": "Feeder clear of mapped drought polygon.", "recommendedAction": "Monitor passenger-volume water conservation protocols.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "del-cor-ndls",
+      "name": "Ajmeri Gate – ITO Crossing",
+      "roadType": "Transit feeder corridor",
+      "coordinates": [[28.6429, 77.2191], [28.6345, 77.2320], [28.6285, 77.2435]],
+      "exposedHazards": ["heat", "flood"],
+      "note": "Primary link connecting central rail hub toward eastern river crossings.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "del-ito-shelter",
+    "districtId": "delhi",
+    "name": "ITO Civic Relief & Community Centre",
+    "type": "shelter",
+    "wardOrArea": "ITO / Yamuna Margin",
+    "coordinates": { "lat": 28.6279, "lng": 77.2410 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Illustrative emergency staging hall near central Yamuna crossings.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Overlaps eastern edge of central thermal polygon.", "routeExposure": "exposed", "routeNote": "Ring Road approach crosses unshaded arterial pavement.", "recommendedAction": "Audit cooling ventilation and drinking-water capacity.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Inside illustrative Yamuna floodplain reference zone.", "routeExposure": "exposed", "routeNote": "Primary approach crosses low floodplain margin.", "recommendedAction": "Confirm raised plinth storage and alternate western staging points.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside illustrative Najafgarh deficit zone.", "routeExposure": "outside", "routeNote": "Corridor clear of mapped deficit zone.", "recommendedAction": "Check emergency tank storage volume.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "del-cor-ito",
+      "name": "Ring Road – ITO Approach",
+      "roadType": "Arterial flood-margin link",
+      "coordinates": [[28.6279, 77.2410], [28.6360, 77.2445], [28.6455, 77.2410]],
+      "exposedHazards": ["flood", "heat"],
+      "note": "Illustrative corridor along Yamuna western margin.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "del-najafgarh",
+    "districtId": "delhi",
+    "name": "Najafgarh Water Supply Node",
+    "type": "water",
+    "wardOrArea": "Najafgarh",
+    "coordinates": { "lat": 28.6115, "lng": 77.0010 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Illustrative outer-west water distribution node serving peri-urban wards.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central polygon; outer plain heatwaves still apply.", "routeExposure": "outside", "routeNote": "Clear of central thermal zone.", "recommendedAction": "Inspect exposed booster lines before summer peaks.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside Yamuna floodplain reference polygon.", "routeExposure": "outside", "routeNote": "Clear of central floodplain zone.", "recommendedAction": "Check local plot drainage during peak August bursts.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside illustrative Najafgarh aquifer stress belt.", "routeExposure": "exposed", "routeNote": "Tanker supply corridor operates within the deficit zone.", "recommendedAction": "Verify piezometer levels and backup tanker schedule ahead of May.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "del-cor-naj",
+      "name": "Najafgarh – Dwarka Supply Feeder",
+      "roadType": "Utility tanker corridor",
+      "coordinates": [[28.6115, 77.0010], [28.6040, 77.0185], [28.5980, 77.0310]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative tanker replenishment link.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "mum-kem",
+    "districtId": "mumbai",
+    "name": "KEM Hospital (King Edward Memorial)",
+    "type": "hospital",
+    "wardOrArea": "Parel",
+    "coordinates": { "lat": 19.0022, "lng": 72.8415 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major municipal tertiary teaching hospital in central Mumbai.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Inside illustrative Lower Parel – Dadar dense core.", "routeExposure": "exposed", "routeNote": "High-density arterial approach carries humid heat loads.", "recommendedAction": "Ensure shaded patient waiting areas and ORS stock.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Hospital block sits slightly south of the Hindmata depression polygon.", "routeExposure": "exposed", "routeNote": "Northern ambulance feeder enters the illustrative Hindmata–Dadar pooling saucer.", "recommendedAction": "Pre-plan alternate coastal/western detours during spring high-tide rain alerts.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside eastern fringe utility buffer.", "routeExposure": "outside", "routeNote": "Clear of mapped drought zone.", "recommendedAction": "Maintain routine reserve tank checks.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "mum-cor-kem",
+      "name": "Parel – Hindmata Ambulance Spine",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[19.0022, 72.8415], [19.0120, 72.8430], [19.0205, 72.8442]],
+      "exposedHazards": ["flood", "heat"],
+      "note": "Primary north-south emergency link crossing Hindmata.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "mum-dadar",
+    "districtId": "mumbai",
+    "name": "Dadar Rail Interchange",
+    "type": "transit",
+    "wardOrArea": "Dadar",
+    "coordinates": { "lat": 19.0178, "lng": 72.8432 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Primary Western and Central line commuter interchange.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Inside dense central thermal polygon.", "routeExposure": "exposed", "routeNote": "Crowded open approaches retain afternoon heat.", "recommendedAction": "Review drinking-water stations and fan ventilation.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Inside illustrative Hindmata–Dadar depression zone.", "routeExposure": "exposed", "routeNote": "Eastern and southern approaches traverse pooling margins.", "recommendedAction": "Coordinate pump readiness and commuter rerouting protocols.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside eastern fringe buffer.", "routeExposure": "outside", "routeNote": "Clear of drought polygon.", "recommendedAction": "Monitor station water demand.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "mum-cor-dadar",
+      "name": "Dadar East – Dr Ambedkar Rd",
+      "roadType": "Transit feeder corridor",
+      "coordinates": [[19.0178, 72.8432], [19.0155, 72.8510], [19.0105, 72.8555]],
+      "exposedHazards": ["flood", "heat"],
+      "note": "Major commuter dispersal corridor.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "mum-kurla",
+    "districtId": "mumbai",
+    "name": "Kurla Relief & Civic Hall",
+    "type": "shelter",
+    "wardOrArea": "Kurla",
+    "coordinates": { "lat": 19.0728, "lng": 72.8826 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Illustrative monsoon shelter near eastern Mithi corridor.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside southern Parel thermal polygon.", "routeExposure": "outside", "routeNote": "Clear of Parel core.", "recommendedAction": "Maintain pre-summer fan checks.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Inside illustrative Kurla–Mithi low basin.", "routeExposure": "exposed", "routeNote": "All local arterial feeder roads traverse estuarine margin.", "recommendedAction": "Confirm raised supply plinth and pump readiness.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside Bhandup fringe buffer.", "routeExposure": "outside", "routeNote": "Clear of mapped drought zone.", "recommendedAction": "Verify emergency potable storage.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "mum-cor-kurla",
+      "name": "LBS Marg – Mithi Crossing",
+      "roadType": "Relief staging corridor",
+      "coordinates": [[19.0728, 72.8826], [19.0650, 72.8740], [19.0585, 72.8680]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative low-elevation road link.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "mum-bhandup",
+    "districtId": "mumbai",
+    "name": "Bhandup Water Complex Node",
+    "type": "water",
+    "wardOrArea": "Bhandup",
+    "coordinates": { "lat": 19.1510, "lng": 72.9270 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Illustrative major municipal water filtration and distribution hub.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central thermal polygon.", "routeExposure": "outside", "routeNote": "Clear of central polygon.", "recommendedAction": "Inspect exposed dosing lines.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Higher eastern ridge outside Mithi basin.", "routeExposure": "outside", "routeNote": "Access link clear of mapped basins.", "recommendedAction": "Maintain slope drainage checks.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside illustrative eastern fringe supply buffer.", "routeExposure": "exposed", "routeNote": "Supply monitoring corridor crosses sensitivity buffer.", "recommendedAction": "Track official seven-lake reservoir reserves closely.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "mum-cor-bhandup",
+      "name": "Bhandup – Eastern Express Feeder",
+      "roadType": "Utility maintenance road",
+      "coordinates": [[19.1510, 72.9270], [19.1460, 72.9380], [19.1410, 72.9460]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative bulk-water access route.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "blr-victoria",
+    "districtId": "bengaluru",
+    "name": "Victoria Hospital (BMCRI)",
+    "type": "hospital",
+    "wardOrArea": "KR Market",
+    "coordinates": { "lat": 12.9634, "lng": 77.5739 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major government tertiary hospital in central Bengaluru.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Inside illustrative Majestic–KR Market thermal core.", "routeExposure": "exposed", "routeNote": "Dense market approaches carry heavy afternoon radiant heat.", "recommendedAction": "Audit shaded outpatient spaces and drinking-water points.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Central ridge location outside Bellandur valley polygon.", "routeExposure": "outside", "routeNote": "Immediate feeder clear of mapped valley zones.", "recommendedAction": "Keep perimeter storm grates clean prior to September rains.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside northern Yelahanka aquifer stress zone.", "routeExposure": "outside", "routeNote": "Clear of mapped drought zone.", "recommendedAction": "Verify reserve storage tank volume.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "blr-cor-vic",
+      "name": "KR Market – Mysore Rd Link",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[12.9634, 77.5739], [12.9710, 77.5715], [12.9784, 77.5695]],
+      "exposedHazards": ["heat"],
+      "note": "Primary link connecting hospital with KSR rail hub.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "blr-bellandur",
+    "districtId": "bengaluru",
+    "name": "Bellandur Public School",
+    "type": "school",
+    "wardOrArea": "Bellandur",
+    "coordinates": { "lat": 12.9255, "lng": 77.6762 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Illustrative eastern corridor school adjacent to lake-valley drainage.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central Majestic polygon.", "routeExposure": "outside", "routeNote": "Clear of central polygon.", "recommendedAction": "Maintain hydration breaks in April.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Campus sits slightly west of valley floor center.", "routeExposure": "exposed", "routeNote": "Primary eastern student commute corridor traverses illustrative Bellandur lake-valley zone.", "recommendedAction": "Define early-dismissal guidance and alternate high-ground pickup routes.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside Yelahanka polygon.", "routeExposure": "outside", "routeNote": "Clear of mapped drought zone.", "recommendedAction": "Inspect rooftop rainwater-harvesting filters.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "blr-cor-bell",
+      "name": "Outer Ring – Bellandur Valley Link",
+      "roadType": "School commuter road",
+      "coordinates": [[12.9255, 77.6762], [12.9295, 77.6880], [12.9360, 77.6980]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative valley-margin commute corridor.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "blr-yelahanka",
+    "districtId": "bengaluru",
+    "name": "Yelahanka Water Works Node",
+    "type": "water",
+    "wardOrArea": "Yelahanka",
+    "coordinates": { "lat": 13.1007, "lng": 77.5963 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Illustrative northern water supply reference node.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central thermal polygon.", "routeExposure": "outside", "routeNote": "Clear of central zone.", "recommendedAction": "Check exposed tank covers.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside Bellandur valley zone.", "routeExposure": "outside", "routeNote": "Clear of mapped flood zone.", "recommendedAction": "Verify local plot drainage.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside illustrative Yelahanka outer aquifer stress zone.", "routeExposure": "exposed", "routeNote": "Tanker supply corridor operates within stress zone.", "recommendedAction": "Monitor borewell piezometers and bulk tanker contingency routes.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "blr-cor-yel",
+      "name": "Yelahanka – Doddaballapur Feeder",
+      "roadType": "Utility tanker corridor",
+      "coordinates": [[13.1007, 77.5963], [13.0920, 77.5840], [13.0810, 77.5740]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative supply corridor.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "kol-sskm",
+    "districtId": "kolkata",
+    "name": "SSKM Hospital (IPGMER)",
+    "type": "hospital",
+    "wardOrArea": "Bhowanipore",
+    "coordinates": { "lat": 22.5393, "lng": 88.3426 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Premier state referral hospital serving eastern India.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Slightly south of Howrah–Central core polygon.", "routeExposure": "potential", "routeNote": "Northern ambulance link approaches central thermal zone.", "recommendedAction": "Audit shaded outpatient spaces and drinking-water points.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "West of eastern wetland outfall polygon.", "routeExposure": "outside", "routeNote": "Western approaches clear of Dhapa basin.", "recommendedAction": "Check internal campus storm drainage before July rains.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside eastern fringe aquifer zone.", "routeExposure": "outside", "routeNote": "Clear of drought polygon.", "recommendedAction": "Maintain routine reserve tank checks.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "kol-cor-sskm",
+      "name": "AJC Bose Rd – Central Link",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[22.5393, 88.3426], [22.5515, 88.3470], [22.5620, 88.3525]],
+      "exposedHazards": ["heat"],
+      "note": "Primary north-south medical link.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "kol-dhapa",
+    "districtId": "kolkata",
+    "name": "Dhapa Community School & Shelter",
+    "type": "shelter",
+    "wardOrArea": "East Kolkata Margin",
+    "coordinates": { "lat": 22.5480, "lng": 88.4090 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Illustrative community staging hall bordering eastern wetland outflow.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central thermal belt.", "routeExposure": "outside", "routeNote": "Clear of central polygon.", "recommendedAction": "Check ventilation fans.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Inside illustrative Dhapa outfall basin.", "routeExposure": "exposed", "routeNote": "Access corridor crosses wetland margin.", "recommendedAction": "Verify raised plinth height and pump readiness.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside northeastern fringe zone.", "routeExposure": "outside", "routeNote": "Clear of drought zone.", "recommendedAction": "Maintain clean drinking-water storage.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "kol-cor-dhapa",
+      "name": "EM Bypass – Dhapa Approach",
+      "roadType": "Relief staging corridor",
+      "coordinates": [[22.5480, 88.4090], [22.5560, 88.4010], [22.5640, 88.3960]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative drainage-margin corridor.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "kol-saltlake",
+    "districtId": "kolkata",
+    "name": "Salt Lake Sector V Utility Node",
+    "type": "water",
+    "wardOrArea": "Salt Lake",
+    "coordinates": { "lat": 22.5735, "lng": 88.4331 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Illustrative eastern municipal utility reference node.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside Howrah core polygon.", "routeExposure": "outside", "routeNote": "Clear of central polygon.", "recommendedAction": "Inspect exposed supply headers.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "North of Dhapa outfall margin.", "routeExposure": "potential", "routeNote": "Southern link brushes northern edge of eastern drainage basin.", "recommendedAction": "Verify pump seals during heavy July rain.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside illustrative fringe aquifer sensitivity zone.", "routeExposure": "exposed", "routeNote": "Local maintenance corridor inside sensitivity margin.", "recommendedAction": "Track seasonal supply-pressure logs.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "kol-cor-sl",
+      "name": "Sector V – Ring Feeder",
+      "roadType": "Utility access road",
+      "coordinates": [[22.5735, 88.4331], [22.5690, 88.4260], [22.5635, 88.4190]],
+      "exposedHazards": ["drought", "flood"],
+      "note": "Illustrative eastern utility road.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "hyd-ogh",
+    "districtId": "hyderabad",
+    "name": "Osmania General Hospital",
+    "type": "hospital",
+    "wardOrArea": "Afzal Gunj",
+    "coordinates": { "lat": 17.3753, "lng": 78.4744 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Historic tertiary public hospital along the Musi corridor.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "South of Secunderabad core polygon.", "routeExposure": "outside", "routeNote": "Southern approaches clear of northern thermal belt.", "recommendedAction": "Check cooling capacity and ORS supply.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Inside illustrative Musi central river corridor.", "routeExposure": "exposed", "routeNote": "River-adjacent bridge links traverse mapped corridor.", "recommendedAction": "Inspect ground-floor equipment elevation and alternate northern detours.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside western Himayat Sagar margin.", "routeExposure": "outside", "routeNote": "Clear of drought polygon.", "recommendedAction": "Verify reserve drinking-water tanks.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "hyd-cor-ogh",
+      "name": "Afzal Gunj – Musi Bridge Link",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[17.3753, 78.4744], [17.3780, 78.4860], [17.3815, 78.4960]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative riverfront emergency approach.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "hyd-sec",
+    "districtId": "hyderabad",
+    "name": "Secunderabad Railway Station",
+    "type": "transit",
+    "wardOrArea": "Secunderabad",
+    "coordinates": { "lat": 17.4344, "lng": 78.5016 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major regional rail interchange serving Telangana.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Inside illustrative Secunderabad thermal core.", "routeExposure": "exposed", "routeNote": "Unshaded arterial aprons experience extreme May heat.", "recommendedAction": "Audit drinking-water kiosks and passenger shade.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "North of Musi corridor.", "routeExposure": "outside", "routeNote": "Local approach outside river zone.", "recommendedAction": "Keep station underpass drains clear.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside Himayat Sagar zone.", "routeExposure": "outside", "routeNote": "Clear of drought zone.", "recommendedAction": "Monitor water efficiency logs.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "hyd-cor-sec",
+      "name": "SD Road – Station Approach",
+      "roadType": "Transit feeder corridor",
+      "coordinates": [[17.4344, 78.5016], [17.4385, 78.4950], [17.4420, 78.4890]],
+      "exposedHazards": ["heat"],
+      "note": "Primary station road link.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "hyd-himayat",
+    "districtId": "hyderabad",
+    "name": "Himayat Sagar Utility Node",
+    "type": "water",
+    "wardOrArea": "Rajendranagar Fringe",
+    "coordinates": { "lat": 17.3260, "lng": 78.3650 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Illustrative reservoir catchment monitoring node.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central thermal belt.", "routeExposure": "outside", "routeNote": "Clear of heat polygon.", "recommendedAction": "Track evaporative loss indicators.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Upstream of central Musi polygon.", "routeExposure": "outside", "routeNote": "Clear of urban core flood polygon.", "recommendedAction": "Follow official reservoir release notices.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside illustrative Himayat Sagar catchment zone.", "routeExposure": "exposed", "routeNote": "Inspection road crosses deficit sensitivity margin.", "recommendedAction": "Link live reservoir level bulletins.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "hyd-cor-him",
+      "name": "ORR – Reservoir Maintenance Road",
+      "roadType": "Utility access road",
+      "coordinates": [[17.3260, 78.3650], [17.3340, 78.3780], [17.3420, 78.3900]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative utility link.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "amd-civil",
+    "districtId": "ahmedabad",
+    "name": "Civil Hospital Ahmedabad",
+    "type": "hospital",
+    "wardOrArea": "Asarwa",
+    "coordinates": { "lat": 23.0525, "lng": 72.6028 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "One of the largest public tertiary hospitals in western India.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Inside illustrative Kalupur–Asarwa urban heat core.", "routeExposure": "exposed", "routeNote": "Arterial ambulance link passes through dense hot pavement.", "recommendedAction": "Maintain dedicated heat-stroke ward cooling and shaded waiting bays.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "East of Sabarmati approach margin.", "routeExposure": "outside", "routeNote": "Clear of riverfront polygon.", "recommendedAction": "Keep courtyard storm drains clear.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside southern Vatva stress belt.", "routeExposure": "outside", "routeNote": "Clear of drought polygon.", "recommendedAction": "Audit bulk water storage tanks.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "amd-cor-civil",
+      "name": "Asarwa – Kalupur Referral Spine",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[23.0525, 72.6028], [23.0400, 72.6018], [23.0268, 72.6008]],
+      "exposedHazards": ["heat"],
+      "note": "Primary link between hospital and Kalupur rail hub.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "amd-school",
+    "districtId": "ahmedabad",
+    "name": "Sabarmati Riverfront Municipal School",
+    "type": "school",
+    "wardOrArea": "Riverfront Central",
+    "coordinates": { "lat": 23.0285, "lng": 72.5760 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Illustrative civic school along central riverfront approach.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "West of eastern Kalupur heat polygon.", "routeExposure": "potential", "routeNote": "Eastern commute corridor nears Kalupur thermal belt.", "recommendedAction": "Schedule morning assemblies and verify drinking-water coolers.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Higher bank edge outside river depression center.", "routeExposure": "exposed", "routeNote": "Primary bridge-side approach crosses illustrative Sabarmati margin.", "recommendedAction": "Confirm alternate high-ground pickup routes during heavy monsoon warnings.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside Vatva belt.", "routeExposure": "outside", "routeNote": "Clear of drought polygon.", "recommendedAction": "Inspect rooftop rainwater recharge pits.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "amd-cor-school",
+      "name": "Riverfront – Ellisbridge Link",
+      "roadType": "School commuter road",
+      "coordinates": [[23.0285, 72.5760], [23.0240, 72.5710], [23.0195, 72.5670]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative bridge approach link.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "amd-vatva",
+    "districtId": "ahmedabad",
+    "name": "Vatva Water Distribution Depot",
+    "type": "water",
+    "wardOrArea": "Vatva",
+    "coordinates": { "lat": 22.9565, "lng": 72.6345 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Illustrative southern industrial-residential water node.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside northern Kalupur polygon.", "routeExposure": "outside", "routeNote": "Clear of central zone.", "recommendedAction": "Shade exposed pump rooms.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside Sabarmati polygon.", "routeExposure": "outside", "routeNote": "Clear of river margin.", "recommendedAction": "Inspect plot drains.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside illustrative Vatva fringe stress belt.", "routeExposure": "exposed", "routeNote": "Supply corridor sits within dry-season sensitivity belt.", "recommendedAction": "Track canal allocation schedules closely.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "amd-cor-vatva",
+      "name": "Vatva GIDC – Depot Link",
+      "roadType": "Utility tanker corridor",
+      "coordinates": [[22.9565, 72.6345], [22.9505, 72.6460], [22.9445, 72.6540]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative utility road.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "jai-sms",
+    "districtId": "jaipur",
+    "name": "SMS Hospital (Sawai Man Singh)",
+    "type": "hospital",
+    "wardOrArea": "Adarsh Nagar / Rambagh",
+    "coordinates": { "lat": 26.9065, "lng": 75.8170 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Primary tertiary government hospital serving Rajasthan.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Slightly east of central station–MI Road thermal belt.", "routeExposure": "exposed", "routeNote": "Western referral corridor enters central urban heat polygon.", "recommendedAction": "Maintain heat-stroke triage beds and shaded ambulance bays.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "North of Sanganer nullah margin.", "routeExposure": "outside", "routeNote": "Clear of southern runoff polygon.", "recommendedAction": "Keep courtyard drains clear.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside northeastern Ramgarh dry catchment.", "routeExposure": "outside", "routeNote": "Clear of drought zone.", "recommendedAction": "Verify reserve storage volumes.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "jai-cor-sms",
+      "name": "MI Road – SMS Hospital Feeder",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[26.9065, 75.8170], [26.9125, 75.8025], [26.9196, 75.7878]],
+      "exposedHazards": ["heat"],
+      "note": "Connects hospital to Jaipur Junction.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "jai-sanganer",
+    "districtId": "jaipur",
+    "name": "Sanganer Government School",
+    "type": "school",
+    "wardOrArea": "Sanganer",
+    "coordinates": { "lat": 26.8205, "lng": 75.7870 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Illustrative southern public school near seasonal drainage channel.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central polygon.", "routeExposure": "outside", "routeNote": "Clear of central zone.", "recommendedAction": "Shift outdoor sports indoors during peak May.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Inside illustrative Sanganer nullah margin.", "routeExposure": "exposed", "routeNote": "Approach corridor crosses low sandy channel.", "recommendedAction": "Coordinate monsoon early-dismissal guidance.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside Ramgarh catchment.", "routeExposure": "outside", "routeNote": "Clear of drought zone.", "recommendedAction": "Service rainwater-harvesting tanks.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "jai-cor-sang",
+      "name": "Tonk Rd – Sanganer Link",
+      "roadType": "School commuter road",
+      "coordinates": [[26.8205, 75.7870], [26.8280, 75.7980], [26.8325, 75.8090]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative seasonal runoff crossing.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "jai-ramgarh",
+    "districtId": "jaipur",
+    "name": "Ramgarh Catchment Node",
+    "type": "water",
+    "wardOrArea": "Ramgarh Fringe",
+    "coordinates": { "lat": 27.0150, "lng": 75.9480 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Illustrative watershed sensitivity monitoring marker.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central thermal belt.", "routeExposure": "outside", "routeNote": "Clear of city core.", "recommendedAction": "Maintain routine summer checks.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside Sanganer polygon.", "routeExposure": "outside", "routeNote": "Clear of southern runoff polygon.", "recommendedAction": "Check culvert status during cloudbursts.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside illustrative Ramgarh dry catchment zone.", "routeExposure": "exposed", "routeNote": "Access corridor operates inside dry catchment.", "recommendedAction": "Pair monitoring with Bisalpur transfer notices.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "jai-cor-ram",
+      "name": "Ramgarh Inspection Access",
+      "roadType": "Utility access road",
+      "coordinates": [[27.0150, 75.9480], [27.0060, 75.9340], [26.9980, 75.9220]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative watershed monitoring link.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "guw-gmch",
+    "districtId": "guwahati",
+    "name": "GMCH Guwahati (Bhangagarh)",
+    "type": "hospital",
+    "wardOrArea": "Bhangagarh",
+    "coordinates": { "lat": 26.1538, "lng": 91.7705 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major tertiary referral hospital serving Assam and Northeast states.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "South of Paltan Bazar core polygon.", "routeExposure": "potential", "routeNote": "Northwestern corridor reaches central humid-heat pocket.", "recommendedAction": "Check ventilation and backup power in outpatient wards.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Higher foothill block slightly south of Bharalu basin.", "routeExposure": "exposed", "routeNote": "Northern referral corridor crosses illustrative Bharalu–Paltan Bazar low basin.", "recommendedAction": "Pre-plan alternate uphill ambulance access during peak June–July rain.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside western hillside fringe.", "routeExposure": "outside", "routeNote": "Clear of drought polygon.", "recommendedAction": "Maintain routine reserve tank checks.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "guw-cor-gmch",
+      "name": "GS Road – Bhangagarh – Paltan Link",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[26.1538, 91.7705], [26.1670, 91.7620], [26.1818, 91.7510]],
+      "exposedHazards": ["flood"],
+      "note": "Primary link connecting GMCH with central station.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "guw-zooroad",
+    "districtId": "guwahati",
+    "name": "Zoo Road Community Shelter",
+    "type": "shelter",
+    "wardOrArea": "Zoo Road",
+    "coordinates": { "lat": 26.1685, "lng": 91.7810 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Illustrative relief staging hall near central drainage corridor.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "East of Paltan Bazar thermal polygon.", "routeExposure": "outside", "routeNote": "Clear of central polygon.", "recommendedAction": "Check fan and airflow capacity.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Inside illustrative Bharalu low basin.", "routeExposure": "exposed", "routeNote": "Approach road prone to hill-runoff pooling.", "recommendedAction": "Verify raised plinth supply storage.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "Outside western fringe.", "routeExposure": "outside", "routeNote": "Clear of drought zone.", "recommendedAction": "Verify potable storage volume.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "guw-cor-zoo",
+      "name": "Zoo Road – RG Baruah Link",
+      "roadType": "Relief staging corridor",
+      "coordinates": [[26.1685, 91.7810], [26.1745, 91.7720], [26.1800, 91.7620]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative drainage-corridor road.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "guw-pandu",
+    "districtId": "guwahati",
+    "name": "Pandu Ghat Water Point",
+    "type": "water",
+    "wardOrArea": "Pandu",
+    "coordinates": { "lat": 26.1645, "lng": 91.6820 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Illustrative western riverside water utility marker.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central thermal belt.", "routeExposure": "outside", "routeNote": "Clear of city core.", "recommendedAction": "Maintain routine pump checks.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "West of central Bharalu basin.", "routeExposure": "outside", "routeNote": "Separate drainage zone; inspect river stage independently.", "recommendedAction": "Monitor Brahmaputra stage alerts.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside illustrative western distribution fringe.", "routeExposure": "exposed", "routeNote": "Feeder road runs across elevated fringe margin.", "recommendedAction": "Track dry-winter pressure logs.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "guw-cor-pandu",
+      "name": "Pandu – Maligaon Supply Link",
+      "roadType": "Utility access road",
+      "coordinates": [[26.1645, 91.6820], [26.1610, 91.6930], [26.1560, 91.7010]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative supply road.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "koc-gh",
+    "districtId": "kochi",
+    "name": "Ernakulam General Hospital",
+    "type": "hospital",
+    "wardOrArea": "Ernakulam Central",
+    "coordinates": { "lat": 9.9722, "lng": 76.2804 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major district government hospital serving central Kochi.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Inside illustrative Ernakulam central transit core.", "routeExposure": "exposed", "routeNote": "Paved central approaches experience humid pre-monsoon heat.", "recommendedAction": "Check outpatient cooling fans and drinking-water stations.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "West of Vyttila backwater canal basin.", "routeExposure": "outside", "routeNote": "Central approach clear of mapped Vyttila/Aluva zones.", "recommendedAction": "Verify storm drain grates before June monsoon.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "South of Aluva intake buffer.", "routeExposure": "outside", "routeNote": "Clear of drought polygon.", "recommendedAction": "Audit backup reserve tanks.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "koc-cor-gh",
+      "name": "Hospital Rd – Ernakulam South Link",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[9.9722, 76.2804], [9.9700, 76.2858], [9.9685, 76.2905]],
+      "exposedHazards": ["heat"],
+      "note": "Primary link connecting hospital with South Junction.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "koc-vyttila",
+    "districtId": "kochi",
+    "name": "Vyttila Mobility & Drainage Node",
+    "type": "transit",
+    "wardOrArea": "Vyttila",
+    "coordinates": { "lat": 9.9672, "lng": 76.3182 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Integrated bus, rail, and water-metro mobility hub.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "East of central Ernakulam thermal polygon.", "routeExposure": "outside", "routeNote": "Clear of central zone.", "recommendedAction": "Maintain shaded platform bays.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Inside illustrative Vyttila backwater canal basin.", "routeExposure": "exposed", "routeNote": "Eastern and western approaches cross canal margins.", "recommendedAction": "Monitor tide-adjusted heavy rain advisories.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "South of Aluva buffer.", "routeExposure": "outside", "routeNote": "Clear of drought polygon.", "recommendedAction": "Check station drinking-water systems.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "koc-cor-vyt",
+      "name": "SA Road – Vyttila Hub Link",
+      "roadType": "Transit feeder corridor",
+      "coordinates": [[9.9672, 76.3182], [9.9678, 76.3065], [9.9685, 76.2960]],
+      "exposedHazards": ["flood"],
+      "note": "Primary east-west transit connector.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "koc-aluva",
+    "districtId": "kochi",
+    "name": "Aluva Civic Shelter & Intake",
+    "type": "shelter",
+    "wardOrArea": "Aluva",
+    "coordinates": { "lat": 10.1076, "lng": 76.3516 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Illustrative northern riverbank shelter and water-intake reference.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central Ernakulam polygon.", "routeExposure": "outside", "routeNote": "Clear of central zone.", "recommendedAction": "Check ventilation fans.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "exposed", "directNote": "Inside illustrative Aluva Periyar riverbank margin.", "routeExposure": "exposed", "routeNote": "River-crossing link traverses flood margin.", "recommendedAction": "Coordinate upstream dam-release alerts with district shelter plans.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside illustrative salinity/flow monitoring buffer.", "routeExposure": "exposed", "routeNote": "Maintenance route inside buffer.", "recommendedAction": "Track dry-season intake salinity logs.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "koc-cor-alu",
+      "name": "Aluva Bridge – NH544 Approach",
+      "roadType": "Riverbank staging corridor",
+      "coordinates": [[10.1076, 76.3516], [10.1020, 76.3450], [10.0965, 76.3385]],
+      "exposedHazards": ["flood", "drought"],
+      "note": "Illustrative riverbank access link.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "lko-kgmu",
+    "districtId": "lucknow",
+    "name": "KGMU Hospital (King George Medical)",
+    "type": "hospital",
+    "wardOrArea": "Chowk",
+    "coordinates": { "lat": 26.8691, "lng": 80.9163 },
+    "coordinateSource": "Approximate Landmark Reference",
+    "verificationStatus": "HIGH CONFIDENCE",
+    "servingNote": "Major tertiary medical university hospital serving Uttar Pradesh.",
+    "exposure": {
+      "heat": { "directExposure": "exposed", "directNote": "Inside illustrative Charbagh–Chowk thermal core.", "routeExposure": "exposed", "routeNote": "Dense old-city approaches retain severe afternoon heat.", "recommendedAction": "Ensure heat-stroke ward cooling and shaded waiting spaces.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "West of central Gomti river margin polygon.", "routeExposure": "outside", "routeNote": "Western approach clear of river margin.", "recommendedAction": "Verify courtyard storm drains before July.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "West of Chinhat groundwater zone.", "routeExposure": "outside", "routeNote": "Clear of drought polygon.", "recommendedAction": "Maintain routine reserve tank checks.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "lko-cor-kgmu",
+      "name": "Chowk – Hardoi Rd Referral Link",
+      "roadType": "Hospital arterial approach",
+      "coordinates": [[26.8691, 80.9163], [26.8540, 80.9175], [26.8318, 80.9191]],
+      "exposedHazards": ["heat"],
+      "note": "Connects KGMU with Charbagh rail hub.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  },
+  {
+    "id": "lko-gomti",
+    "districtId": "lucknow",
+    "name": "Gomti Nagar Civic School & Shelter",
+    "type": "school",
+    "wardOrArea": "Gomti Nagar",
+    "coordinates": { "lat": 26.8548, "lng": 81.0038 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "REQUIRES GIS VERIFICATION",
+    "servingNote": "Illustrative eastern public school and community hall.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "East of central Chowk thermal polygon.", "routeExposure": "outside", "routeNote": "Clear of central zone.", "recommendedAction": "Schedule morning assemblies during May.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Slightly east of central Gomti polygon.", "routeExposure": "exposed", "routeNote": "Western student commute road crosses illustrative Gomti river margin.", "recommendedAction": "Verify alternate elevated pickup routes during peak monsoon.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "outside", "directNote": "West of Chinhat fringe.", "routeExposure": "outside", "routeNote": "Clear of drought polygon.", "recommendedAction": "Inspect rainwater-harvesting pits.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "lko-cor-gomti",
+      "name": "Gomti Nagar – River Bridge Link",
+      "roadType": "School commuter road",
+      "coordinates": [[26.8548, 81.0038], [26.8555, 80.9860], [26.8565, 80.9680]],
+      "exposedHazards": ["flood"],
+      "note": "Illustrative cross-river commute link.",
+      "verificationStatus": "REQUIRES GIS VERIFICATION"
+    }
+  },
+  {
+    "id": "lko-chinhat",
+    "districtId": "lucknow",
+    "name": "Chinhat Water Supply Node",
+    "type": "water",
+    "wardOrArea": "Chinhat",
+    "coordinates": { "lat": 26.8805, "lng": 81.0450 },
+    "coordinateSource": "Illustrative Demonstration Coordinate",
+    "verificationStatus": "ILLUSTRATIVE DATA",
+    "servingNote": "Illustrative eastern peri-urban tube-well and supply marker.",
+    "exposure": {
+      "heat": { "directExposure": "outside", "directNote": "Outside central thermal polygon.", "routeExposure": "outside", "routeNote": "Clear of central core.", "recommendedAction": "Shade exposed equipment housings.", "confidence": "LIMITED COVERAGE" },
+      "flood": { "directExposure": "outside", "directNote": "Outside Gomti central margin.", "routeExposure": "outside", "routeNote": "Clear of river polygon.", "recommendedAction": "Check plot drainage.", "confidence": "REQUIRES GIS VERIFICATION" },
+      "drought": { "directExposure": "exposed", "directNote": "Inside illustrative Chinhat groundwater zone.", "routeExposure": "exposed", "routeNote": "Tanker supply corridor operates within stress margin.", "recommendedAction": "Track dry-season groundwater levels closely.", "confidence": "LOW CONFIDENCE" }
+    },
+    "feederCorridor": {
+      "id": "lko-cor-chi",
+      "name": "Faizabad Rd – Chinhat Utility Link",
+      "roadType": "Utility tanker corridor",
+      "coordinates": [[26.8805, 81.0450], [26.8730, 81.0320], [26.8660, 81.0220]],
+      "exposedHazards": ["drought"],
+      "note": "Illustrative supply corridor.",
+      "verificationStatus": "ILLUSTRATIVE DATA"
+    }
+  }
+]
