@@ -3,6 +3,10 @@ import express, { type Request, type Response } from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { GoogleGenAI } from '@google/genai';
+import {
+  buildClimateSnapshot,
+  CLIMATE_SNAPSHOT_CACHE_CONTROL,
+} from './api/climate-snapshot.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -78,6 +82,11 @@ function sanitizeCitations(raw: unknown): string[] {
     .map((x) => x.trim().slice(0, 80))
     .slice(0, 5);
 }
+
+app.get('/api/climate-snapshot', (_req: Request, res: Response) => {
+  res.setHeader('Cache-Control', CLIMATE_SNAPSHOT_CACHE_CONTROL);
+  res.json(buildClimateSnapshot());
+});
 
 app.get('/api/assistant/health', (_req: Request, res: Response) => {
   res.json({ ok: true, configured: Boolean(ai) });
